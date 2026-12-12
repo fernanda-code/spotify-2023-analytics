@@ -1,0 +1,952 @@
+﻿ID da faixa;Música;Artistas;Quantidade de artistas;Data de lançamento;Ano de lançamento;Mês de lançamento;Reproduções;Playlists do Spotify;Paradas do Spotify;BPM;Tom musical;Modo musical;Dançabilidade (%);Valência (%);Energia (%);Acústica (%);Instrumentalidade (%);Presença de público ao vivo (%);Presença de fala (%)
+1;Seven (feat. Latto) (Explicit Ver.);Latto, Jung Kook;2;2023-07-14;2023;Julho;141381703;553;147;125;Si;Maior;80;89;83;31;0;8;4
+2;LALA;Myke Towers;1;2023-03-23;2023;Março;133716286;1474;48;92;Dó sustenido;Maior;71;61;74;7;0;10;4
+3;vampire;Olivia Rodrigo;1;2023-06-30;2023;Junho;140003974;1397;113;138;Fá;Maior;51;32;53;17;0;31;6
+4;Cruel Summer;Taylor Swift;1;2019-08-23;2019;Agosto;800840817;7858;100;170;Lá;Maior;55;58;72;11;0;11;15
+5;WHERE SHE GOES;Bad Bunny;1;2023-05-18;2023;Maio;303236322;3133;50;144;Lá;Menor;65;23;80;14;63;11;6
+6;Sprinter;Dave, Central Cee;2;2023-06-01;2023;Junho;183706234;2186;91;141;Dó sustenido;Maior;92;66;58;19;0;8;24
+7;Ella Baila Sola;Eslabon Armado, Peso Pluma;2;2023-03-16;2023;Março;725980112;3090;50;148;Fá;Menor;67;83;76;48;0;8;3
+8;Columbia;Quevedo;1;2023-07-07;2023;Julho;58149378;714;43;100;Fá;Maior;67;26;71;37;0;11;4
+9;fukumean;Gunna;1;2023-05-15;2023;Maio;95217315;1096;83;130;Dó sustenido;Menor;85;22;62;12;0;28;9
+10;La Bebe - Remix;Peso Pluma, Yng Lvcas;2;2023-03-17;2023;Março;553634067;2953;44;170;Ré;Menor;81;56;48;21;0;8;33
+11;un x100to;Bad Bunny, Grupo Frontera;2;2023-04-17;2023;Abril;505671438;2876;40;83;Fá sustenido;Menor;57;56;72;23;0;27;5
+12;Super Shy;NewJeans;1;2023-07-07;2023;Julho;58255150;422;55;150;Fá;Menor;78;52;82;18;0;15;7
+13;Flowers;Miley Cyrus;1;2023-01-12;2023;Janeiro;1316855716;12211;115;118;Não informado;Maior;71;65;68;6;0;3;7
+14;Daylight;David Kushner;1;2023-04-14;2023;Abril;387570742;3528;98;130;Ré;Menor;51;32;43;83;0;9;3
+15;As It Was;Harry Styles;1;2022-03-31;2022;Março;2513188493;23575;130;174;Fá sustenido;Menor;52;66;73;34;0;31;6
+16;Kill Bill;SZA;1;2022-12-08;2022;Dezembro;1163093654;8109;77;89;Sol sustenido;Maior;64;43;73;5;17;16;4
+17;Cupid - Twin Ver.;Fifty Fifty;1;2023-02-24;2023;Fevereiro;496795686;2942;77;120;Si;Menor;78;76;59;43;0;34;3
+18;"What Was I Made For? [From The Motion Picture ""Barbie""]";Billie Eilish;1;2023-07-13;2023;Julho;30546883;873;104;78;Não informado;Maior;44;14;9;96;0;10;3
+19;Classy 101;Feid, Young Miko;2;2023-03-31;2023;Março;335222234;2610;40;100;Si;Maior;86;67;66;14;0;12;16
+20;Like Crazy;Jimin;1;2023-03-24;2023;Março;363369738;596;68;120;Sol;Maior;63;36;73;0;0;36;4
+21;LADY GAGA;Gabito Ballesteros, Junior H, Peso Pluma;3;2023-06-22;2023;Junho;86444842;332;26;140;Fá;Menor;65;87;74;22;0;42;4
+22;I Can See You (Taylor�s Version) (From The;Taylor Swift;1;2023-07-07;2023;Julho;52135248;516;38;123;Fá sustenido;Maior;69;82;76;6;0;6;3
+23;I Wanna Be Yours;Arctic Monkeys;1;2013-01-01;2013;Janeiro;1297026226;12859;110;135;Não informado;Menor;48;44;42;12;2;11;3
+24;Peso Pluma: Bzrp Music Sessions, Vol. 55;Bizarrap, Peso Pluma;2;2023-05-31;2023;Maio;200647221;1313;40;133;Fá;Menor;85;81;67;26;0;12;5
+25;Popular (with Playboi Carti & Madonna) - The Idol Vol. 1 (Music from the HBO Original Series);The Weeknd, Madonna, Playboi Carti;3;2023-06-02;2023;Junho;115364561;1945;87;99;Dó sustenido;Maior;85;83;68;7;0;36;20
+26;SABOR FRESA;Fuerza Regida;1;2023-06-22;2023;Junho;78300654;250;26;130;Sol;Menor;79;96;86;9;0;9;9
+27;Calm Down (with Selena Gomez);R�ma, Selena G;2;2022-03-25;2022;Março;899183384;7112;77;107;Si;Maior;80;82;80;43;0;14;4
+28;MOJABI GHOST;Tainy, Bad Bunny;2;2023-06-29;2023;Junho;61245289;859;40;122;Fá sustenido;Menor;81;74;71;14;0;56;4
+29;Last Night;Morgan Wallen;1;2023-01-31;2023;Janeiro;429829812;2420;19;204;Fá sustenido;Maior;52;52;68;46;0;15;4
+30;Dance The Night (From Barbie The Album);Dua Lipa;1;2023-05-25;2023;Maio;127408954;2988;101;110;Si;Menor;67;78;85;2;0;33;5
+31;Rush;Troye Sivan;1;2023-07-13;2023;Julho;22581161;864;78;126;Fá;Menor;74;35;84;0;0;11;6
+32;TULUM;Peso Pluma, Grupo Frontera;2;2023-06-28;2023;Junho;52294266;266;34;168;Fá sustenido;Maior;56;63;87;39;0;11;5
+33;Creepin';The Weeknd, 21 Savage, Metro Boomin;3;2022-12-02;2022;Dezembro;843957510;6036;88;98;Dó sustenido;Menor;71;17;61;36;0;8;5
+34;Anti-Hero;Taylor Swift;1;2022-10-21;2022;Outubro;999748277;9082;56;97;Mi;Maior;64;51;63;12;0;19;5
+35;TQG;Karol G, Shakira;2;2023-02-23;2023;Fevereiro;618990393;4284;49;180;Mi;Menor;72;61;63;67;0;9;28
+36;Los del Espacio;Big One, Duki, Lit Killah, Maria Becerra, FMK, Rusherking, Emilia, Tiago pzk;8;2023-06-01;2023;Junho;123122413;1150;31;120;Não informado;Maior;81;63;68;11;0;11;4
+37;Fr�gil (feat. Grupo Front;Yahritza Y Su Esencia, Grupo Frontera;2;2023-04-07;2023;Abril;188933502;672;34;150;Fá sustenido;Maior;61;39;73;37;0;11;3
+38;Blank Space;Taylor Swift;1;2014-01-01;2014;Janeiro;1355959075;11434;53;96;Fá;Maior;75;57;68;9;0;13;6
+39;Style;Taylor Swift;1;2014-01-01;2014;Janeiro;786181836;7830;42;95;Ré;Maior;60;48;79;0;0;12;4
+40;TQM;Fuerza Regida;1;2023-05-19;2023;Maio;176553476;584;28;125;Fá;Menor;79;96;85;27;0;11;6
+41;El Azul;Junior H, Peso Pluma;2;2023-02-10;2023;Fevereiro;354495408;692;25;144;Lá;Menor;56;84;65;23;0;10;6
+42;Sunflower - Spider-Man: Into the Spider-Verse;Post Malone, Swae Lee;2;2018-10-09;2018;Outubro;2808096550;24094;78;90;Ré;Maior;76;91;50;54;0;7;5
+43;I'm Good (Blue);Bebe Rexha, David Guetta;2;2022-08-26;2022;Agosto;1109433169;12482;80;128;Sol;Menor;56;38;97;4;0;35;4
+44;See You Again;Tyler, The Creator, Kali Uchis;3;2017-07-21;2017;Julho;1047101291;13387;64;79;Fá sustenido;Maior;56;58;56;37;0;11;10
+45;Barbie World (with Aqua) [From Barbie The Album];Nicki Minaj, Aqua, Ice Spice;3;2023-06-23;2023;Junho;65156199;1117;80;144;Não informado;Maior;77;75;58;52;0;23;25
+46;Angels Like You;Miley Cyrus;1;2020-11-27;2020;Novembro;570515054;3372;19;122;Fá;Maior;67;49;64;10;0;10;3
+47;I Ain't Worried;OneRepublic;1;2022-05-13;2022;Maio;1085685420;8431;76;140;Não informado;Maior;71;82;81;11;0;6;5
+48;Die For You;The Weeknd;1;2016-11-24;2016;Novembro;1647990401;2483;59;134;Dó sustenido;Menor;59;51;52;9;0;15;7
+49;Starboy;The Weeknd, Daft Punk;2;2016-09-21;2016;Setembro;2565529693;29536;79;186;Sol;Maior;68;49;59;16;0;13;28
+50;Die For You - Remix;Ariana Grande, The Weeknd;2;2023-02-24;2023;Fevereiro;518745108;3408;47;67;Dó sustenido;Menor;53;50;53;23;0;44;7
+51;El Cielo;Feid, Myke Towers, Sky Rompiendo;3;2023-06-02;2023;Junho;107753850;1298;38;106;Lá sustenido;Menor;72;17;64;7;0;10;5
+52;Baby Don't Hurt Me;David Guetta, Anne-Marie, Coi Leray;3;2023-04-06;2023;Abril;177740666;4277;66;128;Sol;Maior;60;23;91;0;0;12;3
+53;AMARGURA;Karol G;1;2023-02-24;2023;Fevereiro;153372011;1133;39;107;Fá sustenido;Menor;92;55;70;18;0;15;7
+54;(It Goes Like) Nanana - Edit;Peggy Gou;1;2023-06-15;2023;Junho;57876440;2259;59;130;Sol;Menor;67;96;88;12;19;8;4
+55;Another Love;Tom Odell;1;2012-10-15;2012;Outubro;1813673666;18371;83;123;Mi;Menor;45;13;54;70;0;9;4
+56;Blinding Lights;The Weeknd;1;2019-11-29;2019;Novembro;3703895074;43899;69;171;Dó sustenido;Maior;50;38;80;0;0;9;7
+57;Moonlight;Kali Uchis;1;2023-02-24;2023;Fevereiro;256483385;2649;42;137;Sol;Menor;64;88;72;51;0;17;5
+58;La Bachata;Manuel Turizo;1;2022-05-26;2022;Maio;1214083358;6804;45;125;Sol;Menor;84;85;68;58;0;22;4
+59;S91;Karol G;1;2023-07-14;2023;Julho;16011326;525;41;128;Não informado;Menor;86;42;72;59;0;9;19
+60;cardigan;Taylor Swift;1;2020-07-24;2020;Julho;812019557;7923;29;130;Não informado;Menor;61;53;58;55;0;27;4
+61;T�;dennis, MC Kevin o Chris;2;2023-05-04;2023;Maio;111947664;731;15;130;Si;Maior;86;59;96;50;1;9;5
+62;Boy's a liar Pt. 2;PinkPantheress, Ice Spice;2;2023-02-03;2023;Fevereiro;156338624;5184;41;133;Fá;Maior;70;86;81;25;0;25;5
+63;Left and Right (Feat. Jung Kook of BTS);Charlie Puth, BTS, Jung Kook;3;2022-06-24;2022;Junho;720434240;3107;39;101;Ré;Maior;88;72;59;62;0;9;3
+64;BESO;Rauw Alejandro, ROSAL�;2;2023-03-24;2023;Março;357925728;4053;50;95;Fá;Menor;77;53;64;74;0;17;14
+65;Hey Mor;Ozuna, Feid;2;2022-10-06;2022;Outubro;674072710;4637;38;98;Dó sustenido;Menor;90;40;59;0;0;10;29
+66;Yellow;Chris Molitor;1;1999-01-01;1999;Janeiro;1755214421;31358;43;173;Si;Maior;43;28;66;0;0;23;3
+67;Karma;Taylor Swift;1;2022-10-21;2022;Outubro;404562836;3818;23;90;Sol sustenido;Maior;64;10;62;7;0;48;7
+68;People;Libianca;1;2022-12-02;2022;Dezembro;373199958;3506;56;198;Lá sustenido;Menor;59;71;42;55;0;10;7
+69;Overdrive;Post Malone;1;2023-07-14;2023;Julho;14780425;410;36;140;Dó sustenido;Maior;56;48;73;0;0;35;4
+70;Enchanted (Taylor's Version);Taylor Swift;1;2023-07-07;2023;Julho;39578178;148;24;82;Sol sustenido;Maior;51;22;53;1;0;15;3
+71;BABY HELLO;Rauw Alejandro, Bizarrap;2;2023-06-23;2023;Junho;54266102;1004;35;130;Dó sustenido;Menor;77;84;89;17;0;43;5
+72;Heat Waves;Glass Animals;1;2020-06-28;2020;Junho;2557975762;22543;63;81;Si;Maior;76;53;53;44;0;9;9
+73;golden hour;JVKE;1;2022-07-15;2022;Julho;751134527;4511;36;94;Dó sustenido;Menor;51;14;59;65;18;25;3
+74;Sweater Weather;The Neighbourhood;1;2012-05-14;2012;Maio;2282771485;16413;61;124;Lá sustenido;Maior;61;41;81;5;2;10;3
+75;Quevedo: Bzrp Music Sessions, Vol. 52;Bizarrap, Quevedo;2;2022-07-06;2022;Julho;1356565093;8506;45;128;Ré;Maior;62;55;78;1;3;23;4
+76;Viva La Vida;Coldplay;1;2008-01-01;2008;Janeiro;1592909789;33898;62;138;Fá;Menor;49;42;62;9;0;11;3
+77;Here With Me;d4vd;1;2022-07-17;2022;Julho;635412045;3246;23;132;Mi;Maior;58;27;48;50;0;12;3
+78;Unholy (feat. Kim Petras);Sam Smith, Kim Petras;2;2022-09-22;2022;Setembro;1230675890;8576;42;131;Ré;Maior;71;24;47;1;0;27;9
+79;Yandel 150;Yandel, Feid;2;2022-12-20;2022;Dezembro;585695368;3618;38;168;Fá sustenido;Menor;78;58;73;5;0;10;7
+80;CORAZ�N VA;Maria Becerra;1;2023-06-22;2023;Junho;43857627;370;20;98;Dó sustenido;Maior;68;40;79;33;0;30;6
+81;Riptide;Vance Joy;1;1975-01-01;1975;Janeiro;2009094673;31123;55;102;Dó sustenido;Maior;48;50;73;43;0;15;4
+82;Until I Found You (with Em Beihold) - Em Beihold Version;Em Beihold, Stephen Sanchez;2;2022-04-22;2022;Abril;600976848;2790;30;101;Lá sustenido;Maior;34;32;57;78;0;20;3
+83;Novidade na �;Mc Livinho, DJ Matt D;2;2023-06-23;2023;Junho;39709092;267;9;130;Fá;Maior;63;36;34;76;0;35;9
+84;Back To December (Taylor's Version);Taylor Swift;1;2023-07-07;2023;Julho;39228929;139;17;142;Ré;Maior;50;20;64;1;0;12;3
+85;STAY (with Justin Bieber);Justin Bieber, The Kid Laroi;2;2021-07-09;2021;Julho;2665343922;17050;36;170;Dó sustenido;Maior;59;48;76;4;0;10;5
+86;El Merengue;Marshmello, Manuel Turizo;2;2023-03-03;2023;Março;223633238;2114;44;124;Sol sustenido;Menor;78;70;68;3;1;11;4
+87;Someone You Loved;Lewis Capaldi;1;2018-11-08;2018;Novembro;2887241814;17836;53;110;Dó sustenido;Maior;50;45;41;75;0;11;3
+88;Me Porto Bonito;Chencho Corleone, Bad Bunny;2;2022-05-06;2022;Maio;1440757818;8870;43;92;Dó sustenido;Menor;91;43;71;9;0;9;8
+89;Makeba;Jain;1;2015-06-22;2015;Junho;165484133;6060;53;116;Ré;Maior;82;40;66;39;51;25;7
+90;MONTAGEM - FR PUNK;Ayparia, unxbected;2;2012-06-20;2012;Junho;58054811;641;50;129;Lá;Maior;63;84;82;70;8;9;7
+91;Fast Car;Luke Combs;1;2023-03-24;2023;Março;157058870;1446;12;98;Sol sustenido;Maior;71;67;60;19;0;12;3
+92;What It Is (Solo Version);Doechii;1;2023-03-17;2023;Março;95131998;804;25;172;Dó sustenido;Menor;74;76;76;6;0;10;9
+93;Coco Chanel;Bad Bunny, Eladio Carrion;2;2023-03-17;2023;Março;250305248;1962;38;150;Ré;Maior;68;14;76;4;0;10;4
+94;Don�t Bl;Taylor Swift;1;2017-11-08;2017;Novembro;685032533;4875;23;136;Lá;Menor;62;19;53;11;0;6;4
+95;Still With You;Jung Kook;1;2020-06-05;2020;Junho;38411956;31;39;88;Dó sustenido;Menor;53;34;47;9;0;83;4
+96;All My Life (feat. J. Cole);J. Cole, Lil Durk;2;2023-05-12;2023;Maio;144565150;2175;23;143;Ré sustenido;Maior;83;69;44;15;0;10;33
+97;Say Yes To Heaven;Lana Del Rey;1;2023-03-17;2023;Março;127567540;2000;46;100;Fá sustenido;Menor;49;17;35;71;9;11;3
+98;Snooze;SZA;1;2022-12-09;2022;Dezembro;399686758;2839;25;143;Fá;Maior;56;39;55;14;0;11;13
+99;Summertime Sadness;Lana Del Rey;1;2011-01-01;2011;Janeiro;983637508;20333;52;112;Dó sustenido;Menor;56;24;66;7;0;12;3
+100;Take Two;BTS;1;2023-06-09;2023;Junho;118482347;674;47;93;Sol;Maior;62;57;59;3;0;38;3
+101;Lover;Taylor Swift;1;2012-01-01;2012;Janeiro;882831184;8448;23;206;Sol;Maior;43;50;55;50;0;15;10
+102;Too Many Nights (feat. Don Toliver & with Future);Future, Metro Boomin, Don Toliver;3;2022-12-02;2022;Dezembro;286400165;2110;58;88;Sol;Menor;68;17;71;15;0;11;5
+103;Chemical;Post Malone;1;2023-04-14;2023;Abril;172825906;2528;39;170;Ré;Maior;50;37;90;0;0;12;5
+104;Mockingbird;Eminem;1;2004-01-01;2004;Janeiro;1241559043;12985;61;84;Mi;Menor;62;24;67;21;0;13;28
+105;New Jeans;NewJeans;1;2023-07-07;2023;Julho;29562220;77;35;134;Mi;Menor;81;53;72;51;0;12;5
+106;Primera Cita;Carin Leon;1;2022-04-20;2022;Abril;77309611;266;27;158;Lá sustenido;Maior;54;50;40;61;0;10;6
+107;Cold Heart - PNAU Remix;Dua Lipa, Elton John, Pnau;3;2017-11-10;2017;Novembro;1605224506;21097;52;116;Dó sustenido;Maior;80;92;80;4;0;10;3
+108;Dandelions;Ruth B.;1;2017-04-28;2017;Abril;1116995633;3423;21;117;Dó sustenido;Maior;61;45;69;2;0;9;3
+109;Bones;Imagine Dragons;1;2021-03-11;2021;Março;838079900;4198;44;114;Fá;Menor;77;65;72;2;0;7;5
+110;Set Fire to the Rain;Adele;1;2011-01-01;2011;Janeiro;1163620694;14739;43;108;Ré;Menor;61;47;68;0;0;13;3
+111;Money Trees;Kendrick Lamar, Jay Rock;2;2012-01-01;2012;Janeiro;1093605526;26792;32;144;Mi;Menor;74;37;53;7;0;21;10
+112;Tak Segampang Itu;Anggi Marito;1;2022-12-02;2022;Dezembro;179659294;213;6;130;Fá;Maior;51;18;44;76;0;11;3
+113;LAGUNAS;Jasiel Nu�ez, Peso P;2;2023-06-22;2023;Junho;39058561;58;18;116;Si;Maior;77;79;62;33;1;15;3
+114;Mine (Taylor's Version);Taylor Swift;1;2023-07-07;2023;Julho;36912123;99;15;121;Sol;Maior;65;49;78;0;0;17;4
+115;Everybody Wants To Rule The World;Tears For Fears;1;1985-02-17;1985;Fevereiro;1205951614;41751;25;112;Sol;Maior;64;54;81;36;0;11;6
+116;No Role Modelz;J. Cole;1;2014-12-09;2014;Dezembro;1791000570;21164;36;100;Lá sustenido;Menor;70;47;52;30;0;6;33
+117;Tattoo;Loreen;1;2023-02-25;2023;Fevereiro;201660859;2988;59;150;Ré sustenido;Menor;55;30;78;24;0;12;8
+118;Rara Vez;Taiu, Milo j;2;2023-02-08;2023;Fevereiro;248088961;893;38;120;Fá;Menor;84;96;71;18;0;34;17
+119;VAGABUNDO;Sebastian Yatra, Manuel Turizo, Be�;3;2023-05-12;2023;Maio;90839753;1094;34;127;Si;Menor;82;89;85;4;0;23;6
+120;august;Taylor Swift;1;2020-07-24;2020;Julho;607123776;7324;22;90;Fá;Maior;51;42;61;53;0;9;3
+121;LUNA;Junior H, Peso Pluma;2;2023-06-22;2023;Junho;55842345;201;11;128;Lá;Menor;75;79;63;33;0;15;4
+122;Miracle (with Ellie Goulding);Calvin Harris, Ellie Goulding;2;2023-03-10;2023;Março;211050784;5120;48;143;Lá;Maior;64;31;87;4;4;8;4
+123;Nonsense;Sabrina Carpenter;1;2022-07-15;2022;Julho;342897938;2346;27;139;Sol sustenido;Maior;74;68;68;3;0;26;4
+124;Que Vuelvas;Carin Leon, Grupo Frontera;2;2022-12-09;2022;Dezembro;2762;763;26;162;Lá sustenido;Maior;49;78;64;19;0;11;4
+125;Por las Noches;Peso Pluma;1;2021-06-11;2021;Junho;330346424;457;24;92;Não informado;Maior;81;39;60;31;0;7;3
+126;Feliz Cumplea�os Fe;Feid;1;2022-08-19;2022;Agosto;601863821;3430;38;95;Fá;Maior;87;57;55;10;0;29;7
+127;Can't Hold Us (feat. Ray Dalton);Ray Dalton, Ryan Lewis, Macklemore;3;2011-08-16;2011;Agosto;1953533826;6074;52;146;Ré;Maior;63;88;93;3;0;10;8
+128;Watermelon Sugar;Harry Styles;1;2019-11-17;2019;Novembro;2322580122;21915;34;95;Não informado;Maior;55;56;82;12;0;34;5
+129;lovely - Bonus Track;Billie Eilish, Khalid;2;2017-08-11;2017;Agosto;2355719893;15032;30;115;Mi;Menor;35;12;30;93;0;10;3
+130;Rauw Alejandro: Bzrp Music Sessions, Vol. 56;Rauw Alejandro, Bizarrap;2;2023-06-21;2023;Junho;66902503;871;32;128;Si;Maior;78;59;65;10;0;26;5
+131;Queencard;(G)I-DLE;1;2023-05-15;2023;Maio;96273746;451;33;130;Mi;Menor;82;69;83;3;0;27;5
+132;OMG;NewJeans;1;2023-01-02;2023;Janeiro;430977451;1783;27;127;Lá;Menor;80;74;77;36;0;11;4
+133;Radio;Lana Del Rey;1;2011-01-01;2011;Janeiro;284819874;9389;46;150;Ré;Maior;42;20;86;21;0;9;9
+134;Shakira: Bzrp Music Sessions, Vol. 53;Shakira, Bizarrap;2;2023-01-11;2023;Janeiro;721975598;5724;44;122;Ré;Menor;78;50;63;27;0;9;5
+135;505;Arctic Monkeys;1;2007-04-20;2007;Abril;1217120710;13985;25;140;Não informado;Maior;52;20;85;0;0;7;5
+136;Calling (Spider-Man: Across the Spider-Verse) (Metro Boomin & Swae Lee, NAV, feat. A Boogie Wit da Hoodie);Swae Lee, A Boogie Wit da Hoodie, Metro Boomin, NAV;4;2023-06-02;2023;Junho;109276132;1051;16;140;Não informado;Maior;63;22;54;46;0;12;8
+137;Trance (with Travis Scott & Young Thug);Travis Scott, Young Thug, Metro Boomin;3;2022-12-02;2022;Dezembro;276259178;1682;46;119;Dó sustenido;Menor;75;48;53;18;0;18;34
+138;"Tere Vaaste (From ""Zara Hatke Zara Bachke"")";Sachin-Jigar, Shadab Faridi, Altamash Faridi, Amitabh Bhattacharya, Varun Jain;5;2023-05-22;2023;Maio;54225632;182;8;110;Sol;Menor;76;96;72;32;0;9;4
+139;Perfect;Ed Sheeran;1;2017-01-01;2017;Janeiro;2559529074;16596;13;95;Sol sustenido;Maior;60;17;45;16;0;11;2
+140;Romantic Homicide;d4vd;1;2022-07-20;2022;Julho;681583126;2335;23;132;Fá sustenido;Maior;56;20;55;45;1;32;3
+141;Believer;Imagine Dragons;1;2017-01-31;2017;Janeiro;2594040133;18986;23;125;Lá sustenido;Menor;77;74;78;4;0;23;11
+142;Novo Balan�;Veigh, Bvga Beatz, Supernova Ent, Prod Malax;4;2023-05-19;2023;Maio;81102253;283;7;124;Ré sustenido;Menor;84;65;50;67;0;13;6
+143;Gol Bolinha, Gol Quadrado 2;Mc Pedrinho, DJ 900;2;2023-06-01;2023;Junho;11956641;293;8;133;Si;Menor;93;68;65;42;0;12;25
+144;Without Me;Eminem;1;2002-01-01;2002;Janeiro;1687664027;21081;43;112;Sol;Maior;92;67;66;0;0;36;9
+145;QUEMA;Sog, Ryan Castro, Peso Pluma;3;2023-07-13;2023;Julho;11599388;437;31;97;Não informado;Maior;79;92;89;5;0;6;5
+146;Stargirl Interlude;The Weeknd, Lana Del Rey;2;2016-11-24;2016;Novembro;611700552;1275;32;90;Fá;Menor;59;52;48;38;5;10;11
+147;Ojitos Lindos;Bomba Est�reo, Bad B;2;2022-05-06;2022;Maio;1133865788;6135;38;80;Ré sustenido;Menor;65;27;69;8;0;53;4
+148;Somewhere Only We Know;Keane;1;2004-01-01;2004;Janeiro;1089402494;20015;16;172;Lá;Maior;45;33;59;6;0;8;3
+149;Those Eyes;New West;1;2019-05-10;2019;Maio;411747614;1507;14;120;Mi;Maior;60;24;35;73;0;31;3
+150;El Gordo Trae El Mando;Chino Pacas;1;2023-01-27;2023;Janeiro;255932395;539;21;140;Sol;Menor;74;96;80;18;0;5;5
+151;Mi Bello Angel;Natanael Cano;1;2023-06-30;2023;Junho;31873544;86;8;128;Lá;Menor;81;90;77;1;0;9;5
+152;Bye;Peso Pluma;1;2023-05-26;2023;Maio;95053634;324;14;122;Não informado;Maior;78;70;81;57;0;10;5
+153;Danza Kuduro;Don Omar, Lucenzo;2;2010-01-01;2010;Janeiro;1279434863;17138;37;130;Não informado;Maior;47;86;92;8;0;5;24
+154;Nosso Quadro;Ana Castela, AgroPlay;2;2023-02-02;2023;Fevereiro;233801632;894;9;160;Lá;Maior;69;61;71;33;0;31;20
+155;Locked Out Of Heaven;Bruno Mars;1;2012-12-05;2012;Dezembro;1481349984;1622;9;144;Fá;Maior;73;87;70;6;0;28;5
+156;Un Finde | CROSSOVER #2;Big One, FMK, Ke personajes;3;2023-04-04;2023;Abril;142095275;561;14;192;Si;Maior;50;85;52;11;0;28;6
+157;Jimmy Cooks (feat. 21 Savage);Drake, 21 Savage;2;2022-06-17;2022;Junho;618885532;5871;27;163;Não informado;Maior;54;40;67;0;0;9;17
+158;Counting Stars;OneRepublic;1;2013-01-01;2013;Janeiro;2011464183;29215;43;122;Dó sustenido;Menor;66;48;71;6;0;12;4
+159;Ghost;Justin Bieber;1;2021-03-19;2021;Março;1167330737;5866;24;154;Ré;Maior;61;41;74;21;0;40;6
+160;Under The Influence;Chris Brown;1;2019-10-04;2019;Outubro;929964809;3859;26;117;Lá;Menor;73;31;69;6;0;11;4
+161;PRC;Natanael Cano, Peso Pluma;2;2023-01-23;2023;Janeiro;436027885;961;26;138;Sol;Menor;78;89;83;10;0;12;5
+162;Gasolina;Daddy Yankee;1;2004-07-13;2004;Julho;657723613;6457;18;96;Não informado;Maior;86;74;80;33;0;8;6
+163;One Dance;Drake, WizKid, Kyla;3;2016-04-04;2016;Abril;2713922350;43257;24;104;Dó sustenido;Maior;77;36;63;1;0;36;5
+164;Enchanted;Taylor Swift;1;2010-01-01;2010;Janeiro;621660989;4564;16;164;Sol sustenido;Maior;45;24;62;8;0;16;3
+165;Save Your Tears;The Weeknd;1;2020-03-20;2020;Março;1591223784;12688;13;118;Não informado;Maior;68;61;82;2;0;50;3
+166;Sure Thing;Miguel;1;2010-05-25;2010;Maio;950906471;13801;19;81;Si;Menor;68;51;60;3;0;19;10
+167;Every Breath You Take - Remastered 2003;The Police;1;1983-01-06;1983;Janeiro;1593270737;22439;19;117;Dó sustenido;Maior;82;73;45;54;0;7;3
+168;The Night We Met;Lord Huron;1;2015-02-02;2015;Fevereiro;1410088830;18515;35;174;Ré;Maior;45;10;37;97;25;64;4
+169;We Found Love;Rihanna, Calvin Harris;2;2011-01-01;2011;Janeiro;1235005533;36843;21;128;Dó sustenido;Maior;73;60;77;3;0;11;4
+170;When I Was Your Man;Bruno Mars;1;2012-12-05;2012;Dezembro;1661187319;2420;11;145;Não informado;Maior;60;43;27;94;0;14;4
+171;Let Me Down Slowly;Alec Benjamin;1;2018-05-25;2018;Maio;1374581173;5897;19;150;Dó sustenido;Menor;65;51;55;73;0;14;3
+172;Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee);A$AP Rocky, Metro Boomin, Roisee;3;2023-06-02;2023;Junho;94186466;727;16;90;Lá;Menor;60;13;53;4;0;21;4
+173;Do I Wanna Know?;Arctic Monkeys;1;2013-01-01;2013;Janeiro;1788326445;33783;26;85;Fá;Maior;55;42;53;17;0;22;3
+174;Demons;Imagine Dragons;1;2012-01-01;2012;Janeiro;1840364617;26694;13;180;Ré sustenido;Maior;33;38;71;20;0;28;5
+175;ýýýýýýýýýýýý;YOASOBI;1;2023-04-12;2023;Abril;143573775;356;16;166;Dó sustenido;Maior;57;84;94;11;0;37;9
+176;Reminder;The Weeknd;1;2016-11-25;2016;Novembro;684675814;6518;17;160;Sol sustenido;Maior;71;40;50;16;0;16;22
+177;Shake It Off;Taylor Swift;1;2014-01-01;2014;Janeiro;1113838873;21335;13;160;Sol;Maior;65;95;80;5;0;41;16
+178;Why'd You Only Call Me When You're High?;Arctic Monkeys;1;2013-01-01;2013;Janeiro;1267333350;23389;29;92;Ré;Maior;70;81;63;4;0;8;4
+179;SNAP;Rosa Linn;1;2022-03-19;2022;Março;726307468;3202;18;170;Não informado;Maior;56;53;64;11;0;45;6
+180;Shape of You;Ed Sheeran;1;2017-01-06;2017;Janeiro;3562543890;32181;10;96;Dó sustenido;Menor;83;93;65;58;0;9;8
+181;Night Changes;One Direction;1;2014-11-17;2014;Novembro;1131090940;7124;18;120;Sol sustenido;Maior;67;40;52;86;0;12;4
+182;Fin de Semana;Oscar Maydon, Junior H;2;2023-01-13;2023;Janeiro;307370144;592;14;98;Não informado;Maior;70;37;54;6;0;9;8
+183;Creep;Radiohead;1;1992-09-21;1992;Setembro;1271293243;36724;7;92;Sol;Maior;53;12;34;1;0;12;4
+184;Car's Outside;James Arthur;1;2019-10-18;2019;Outubro;265882712;794;10;150;Lá;Maior;34;24;56;4;0;11;3
+185;Apocalypse;Cigarettes After Sex;1;2017-03-21;2017;Março;841749534;13091;17;94;Fá;Maior;37;17;47;2;46;11;3
+186;Cheques;Shubh;1;2023-05-19;2023;Maio;47956378;67;8;90;Mi;Menor;74;36;63;26;0;27;5
+187;Pink + White;Frank Ocean;1;2016-08-20;2016;Agosto;806397070;21574;30;160;Lá;Maior;54;54;55;67;0;42;11
+188;Circles;Post Malone;1;2019-08-30;2019;Agosto;2132335812;19664;16;120;Não informado;Maior;70;59;75;24;0;9;4
+189;Just The Way You Are;Bruno Mars;1;2010-01-01;2010;Janeiro;1641426668;21106;13;109;Fá;Maior;63;46;85;1;0;9;5
+190;Take Me To Church;Hozier;1;2013-09-13;2013;Setembro;2135158446;23804;31;129;Mi;Menor;57;41;66;63;0;12;5
+191;Bebe Dame;Fuerza Regida, Grupo Frontera;2;2022-12-16;2022;Dezembro;367316268;849;22;157;Sol;Maior;54;75;60;30;0;7;5
+192;You Belong With Me (Taylor�s Ve;Taylor Swift;1;2021-04-09;2021;Abril;350381515;2619;12;130;Fá sustenido;Maior;63;49;73;5;0;9;3
+193;Titi Me Pregunt�;Bad Bunny;1;2022-05-06;2022;Maio;1264310836;9037;42;107;Fá;Menor;65;19;72;10;0;13;25
+194;Better Than Revenge (Taylor's Version);Taylor Swift;1;2023-07-07;2023;Julho;30343206;86;11;146;Si;Menor;50;67;89;0;0;19;8
+195;Shut up My Moms Calling;Hotel Ugly;1;2020-02-10;2020;Fevereiro;405136812;1788;14;139;Lá;Menor;48;37;41;32;0;10;10
+196;Have You Ever Seen The Rain?;Creedence Clearwater Revival;1;1968-07-01;1968;Julho;1145727611;15890;14;116;Não informado;Maior;74;76;70;7;0;13;3
+197;Es un Secreto;Plan B;1;2010-07-20;2010;Julho;540654286;492;36;95;Fá sustenido;Menor;84;52;77;12;0;7;4
+198;POLARIS - Remix;Feid, Mora, Saiko, Quevedo;4;2023-06-08;2023;Junho;57312735;773;33;170;Sol sustenido;Menor;62;55;80;15;0;37;7
+199;Ditto;NewJeans;1;2022-12-19;2022;Dezembro;397582059;1154;22;134;Fá sustenido;Menor;81;18;64;3;0;10;11
+200;Take On Me;a-ha;1;1984-10-19;1984;Outubro;1479115056;44927;17;84;Fá sustenido;Menor;57;86;90;2;0;9;5
+201;Annihilate (Spider-Man: Across the Spider-Verse) (Metro Boomin & Swae Lee, Lil Wayne, Offset);Swae Lee, Lil Wayne, Offset, Metro Boomin;4;2023-06-02;2023;Junho;86773632;551;4;146;Si;Menor;61;20;48;21;0;12;6
+202;Angel Pt 1 (feat. Jimin of BTS, JVKE & Muni Long);Kodak Black, NLE Choppa, Muni Long, JVKE, Jimin;5;2023-05-01;2023;Maio;133753727;577;14;74;Lá sustenido;Menor;53;24;67;11;0;10;28
+203;Acr�s;Shakira;1;2023-05-11;2023;Maio;123124076;955;29;144;Si;Maior;75;35;48;84;0;10;12
+204;AMG;Natanael Cano, Gabito Ballesteros, Peso Pluma;3;2022-11-24;2022;Novembro;463564958;995;19;136;Si;Menor;77;79;73;15;0;27;10
+205;"Phir Aur Kya Chahiye (From ""Zara Hatke Zara Bachke"")";Arijit Singh, Sachin-Jigar, Amitabha Bhattacharya;3;2023-05-15;2023;Maio;64533040;178;6;100;Mi;Maior;56;53;55;53;0;12;4
+206;S-Class;Stray Kids;1;2023-06-02;2023;Junho;65496046;290;19;105;Fá;Menor;89;67;78;9;0;7;33
+207;Hits Different;Taylor Swift;1;2023-05-26;2023;Maio;68616963;547;0;106;Fá;Maior;67;24;78;15;0;30;4
+208;Chanel;Becky G, Peso Pluma;2;2023-03-30;2023;Março;161460990;681;10;132;Ré;Maior;85;53;68;40;0;9;4
+209;Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray);Metro Boomin, Coi Leray;2;2023-06-02;2023;Junho;70106975;332;5;120;Lá;Maior;78;5;30;21;0;13;5
+210;Area Codes;Kaliii, Kaliii;2;2023-03-17;2023;Março;113509496;1197;13;155;Dó sustenido;Maior;82;51;39;2;0;9;49
+211;Abcdario;Junior H, Eden Mu�;2;2023-05-13;2023;Maio;89933133;262;5;129;Sol sustenido;Maior;70;42;43;78;0;11;3
+212;Obsessed;Abhijay Sharma, Riar Saab;2;2022-09-29;2022;Setembro;71007139;161;6;135;Fá;Menor;80;85;74;62;0;8;9
+213;Pi�man De�;Semicenk, Do�u;2;2023-06-02;2023;Junho;43522589;185;3;98;Lá sustenido;Menor;73;45;62;28;0;13;13
+214;FLOWER;JISOO;1;2023-03-31;2023;Março;232896922;839;18;124;Lá;Menor;84;64;39;3;0;11;4
+215;All The Way Live (Spider-Man: Across the Spider-Verse) (Metro Boomin & Future, Lil Uzi Vert);Future, Lil Uzi Vert, Metro Boomin;3;2023-06-02;2023;Junho;37126685;259;0;135;Lá;Menor;77;28;55;18;0;22;15
+216;Eyes Closed;Ed Sheeran;1;2023-03-23;2023;Março;195576623;2915;30;107;Ré;Maior;78;39;53;30;0;11;6
+217;Escapism.;RAYE, 070 Shake;2;2022-10-12;2022;Outubro;532336353;5129;25;96;Ré;Maior;54;25;74;14;0;9;11
+218;La Jumpa;Arcangel, Bad Bunny;2;2022-11-30;2022;Novembro;538115192;3794;34;123;Sol sustenido;Maior;71;58;70;30;0;32;19
+219;Karma (feat. Ice Spice);Taylor Swift, Ice Spice;2;2023-05-26;2023;Maio;46142772;588;0;90;Sol sustenido;Maior;62;7;62;6;0;58;6
+220;Superhero (Heroes & Villains) [with Future & Chris Brown];Future, Chris Brown, Metro Boomin;3;2022-12-02;2022;Dezembro;401036314;2959;16;117;Fá;Menor;72;45;59;14;0;20;21
+221;Las Morras;BLESSD, Peso Pluma;2;2023-04-04;2023;Abril;127026613;291;8;133;Lá;Menor;78;90;84;31;0;7;4
+222;CHORRITO PA LAS ANIMAS;Feid;1;2022-12-02;2022;Dezembro;345031710;2321;36;96;Sol sustenido;Menor;74;61;83;11;0;35;6
+223;Ch y la Pizza;Fuerza Regida, Natanael Cano;2;2022-12-01;2022;Dezembro;288101651;536;10;149;Sol sustenido;Maior;66;85;60;40;0;14;13
+224;Snow On The Beach (feat. More Lana Del Rey);Lana Del Rey, Taylor Swift;2;2023-05-26;2023;Maio;60350538;359;2;110;Fá sustenido;Menor;66;32;40;81;0;11;3
+225;Players;Coi Leray;1;2022-11-30;2022;Novembro;335074782;4096;6;105;Fá sustenido;Maior;95;62;52;3;0;5;16
+226;Bite Me;ENHYPEN;1;2023-05-22;2023;Maio;76767396;349;69;105;Dó sustenido;Maior;80;69;78;28;0;11;14
+227;Stand By Me (feat. Morgan Wallen);Lil Durk, Morgan Wallen;2;2023-05-26;2023;Maio;46065667;381;5;134;Si;Maior;76;61;58;6;0;16;3
+228;Normal;Feid;1;2022-07-08;2022;Julho;459276435;2461;36;170;Mi;Menor;71;59;56;4;0;27;12
+229;Hummingbird (Metro Boomin & James Blake);James Blake, Metro Boomin;2;2023-06-02;2023;Junho;39666245;277;1;81;Fá sustenido;Maior;59;26;60;46;1;25;13
+230;Seu Brilho Sumiu - Ao Vivo;Israel & Rodolffo, Mari Fernandez;2;2023-03-01;2023;Março;138517666;967;5;154;Fá sustenido;Maior;63;75;92;31;0;91;5
+231;Bad Habit;Steve Lacy;1;2022-06-29;2022;Junho;822633917;8186;12;169;Dó sustenido;Maior;69;69;51;63;0;38;4
+232;CUFF IT;Beyonc�;1;2022-07-29;2022;Julho;595900742;7842;10;115;Sol;Maior;78;64;69;4;0;7;14
+233;Lilith (feat. SUGA of BTS) (Diablo IV Anthem);Halsey, Suga;2;2023-06-05;2023;Junho;51985779;215;6;84;Lá;Menor;43;14;74;1;0;19;8
+234;69;Nicky Jam, Feid;2;2023-05-18;2023;Maio;57945987;1134;22;93;Sol sustenido;Maior;79;58;62;11;0;11;23
+235;Ni�a Bo;Sean Paul, Feid;2;2023-04-21;2023;Abril;115010040;1305;34;91;Sol;Maior;82;47;62;10;0;10;15
+236;Search & Rescue;Drake;1;2023-04-07;2023;Abril;175097833;2066;6;142;Lá sustenido;Menor;82;54;44;6;0;33;7
+237;AMERICA HAS A PROBLEM (feat. Kendrick Lamar);Kendrick Lamar, Beyonc�;2;2023-05-19;2023;Maio;57089066;896;0;126;Dó sustenido;Maior;78;20;70;1;0;16;4
+238;Lavender Haze;Taylor Swift;1;2022-10-21;2022;Outubro;488386797;3763;8;97;Lá sustenido;Maior;73;10;44;26;0;16;8
+239;Link Up (Metro Boomin & Don Toliver, Wizkid feat. BEAM & Toian) - Spider-Verse Remix (Spider-Man: Across the Spider-Verse );WizKid, Toian, Metro Boomin, Don Toliver, Beam;5;2023-06-02;2023;Junho;32761689;197;0;101;Fá;Maior;92;59;51;41;51;26;8
+240;Efecto;Bad Bunny;1;2022-05-06;2022;Maio;1047480053;4004;33;98;Sol;Menor;80;23;48;14;0;6;5
+241;Erro Gostoso - Ao Vivo;Simone Mendes;1;2023-01-27;2023;Janeiro;153454328;984;5;154;Fá sustenido;Maior;59;63;89;18;0;80;9
+242;Cupido;Tini;1;2023-02-14;2023;Fevereiro;217672943;1240;24;120;Lá;Maior;91;63;58;52;0;31;22
+243;Just Wanna Rock;Lil Uzi Vert;1;2022-10-17;2022;Outubro;457184829;3995;13;150;Si;Maior;49;4;55;7;0;6;3
+244;Unstoppable;Sia;1;2016-01-21;2016;Janeiro;939844851;7681;13;174;Lá;Maior;47;27;78;11;0;10;8
+245;Until I Found You;Stephen Sanchez;1;2021-09-01;2021;Setembro;726434358;4427;4;202;Lá sustenido;Maior;34;25;51;69;0;18;4
+246;Rich Flex;Drake, 21 Savage;2;2022-11-04;2022;Novembro;573633020;4657;18;153;Si;Menor;56;42;52;5;0;36;24
+247;Easy On Me;Adele;1;2021-10-14;2021;Outubro;1406111294;10195;20;142;Fá;Maior;60;13;37;58;0;13;3
+248;Cart�o B;MC Caverinha, KayBlack;2;2023-05-11;2023;Maio;71573339;269;4;108;Lá;Menor;84;55;47;26;0;20;64
+249;Danger (Spider) (Offset & JID);Offset, JID;2;2023-06-02;2023;Junho;24975653;214;0;143;Si;Maior;83;25;69;4;0;23;12
+250;Oi Balde - Ao Vivo;Z� Neto & Crist;1;2023-02-14;2023;Fevereiro;145458418;845;2;108;Ré;Maior;67;55;67;60;0;80;5
+251;The Real Slim Shady;Eminem;1;2000-01-01;2000;Janeiro;1424589568;20763;27;104;Fá;Menor;95;78;66;3;0;4;6
+252;MERCHO;Migrantes, LiL CaKe, Nico Valdi;3;2022-12-16;2022;Dezembro;231332117;1267;20;93;Fá sustenido;Menor;84;96;79;43;0;18;11
+253;The Color Violet;Tory Lanez;1;2021-12-10;2021;Dezembro;415932686;2585;32;105;Fá sustenido;Menor;65;46;53;16;0;9;5
+254;Glimpse of Us;Joji;1;2022-06-10;2022;Junho;988515741;6330;6;170;Sol sustenido;Maior;44;27;32;89;0;14;5
+255;Mejor Que Yo;Mambo Kingz, DJ Luian, Anuel Aa;3;2023-05-04;2023;Maio;50847624;675;1;178;Dó sustenido;Menor;62;56;66;18;0;12;5
+256;Curtains;Ed Sheeran;1;2023-05-05;2023;Maio;39893489;715;0;176;Fá sustenido;Menor;50;44;76;10;0;32;5
+257;UNFORGIVEN (feat. Nile Rodgers);Nile Rodgers, LE SSERAFIM;2;2023-05-01;2023;Maio;92035115;327;13;104;Mi;Menor;80;38;88;11;0;11;5
+258;Haegeum;Agust D;1;2023-04-21;2023;Abril;118810253;244;12;85;Sol;Maior;70;83;84;31;0;47;30
+259;Conex�es de M�fia (feat. Rich;Rich The Kid, Matu�;2;2023-04-30;2023;Abril;77233241;385;4;117;Fá sustenido;Menor;77;69;58;39;0;26;5
+260;MIENTRAS ME CURO DEL CORA;Karol G;1;2023-02-24;2023;Fevereiro;206399629;1020;35;80;Não informado;Maior;52;57;48;86;0;15;39
+261;Never Felt So Alone;Labrinth;1;2023-04-07;2023;Abril;117747907;1730;3;98;Fá;Maior;44;36;41;50;0;38;5
+262;X SI VOLVEMOS;Karol G, Romeo Santos;2;2023-02-02;2023;Fevereiro;266624541;2127;33;178;Dó sustenido;Menor;79;58;78;34;0;11;25
+263;ceilings;Lizzy McAlpine;1;2022-04-08;2022;Abril;293186992;3242;9;148;Lá;Maior;51;27;33;48;0;22;3
+264;Cupid;Fifty Fifty;1;2023-02-24;2023;Fevereiro;139681964;526;10;120;Ré;Maior;77;94;66;65;0;38;3
+265;I AM;IVE;1;2023-04-10;2023;Abril;123132751;366;15;122;Mi;Menor;68;38;88;1;0;8;5
+266;Cupid � Twin Ver. (FIFTY FIFTY) � Spe;sped up 8282;1;1997-01-01;1997;Janeiro;103762518;472;2;144;Fá;Maior;74;75;73;42;0;9;4
+267;Shorty Party;Cartel De Santa, La Kelly;2;2023-03-04;2023;Março;162887075;432;12;96;Ré;Maior;93;47;47;33;0;10;36
+268;Super;SEVENTEEN;1;2023-04-24;2023;Abril;91221625;271;12;137;Sol sustenido;Maior;77;35;88;16;0;17;9
+269;Slut Me Out;NLE Choppa;1;2022-04-22;2022;Abril;190490915;816;4;121;Fá sustenido;Menor;94;71;61;12;0;53;42
+270;Double Fantasy (with Future);The Weeknd, Future;2;2023-04-21;2023;Abril;96180277;1169;0;119;Lá;Menor;60;10;57;1;0;50;3
+271;All Of The Girls You Loved Before;Taylor Swift;1;2019-08-23;2019;Agosto;185240616;1282;6;96;Ré;Maior;72;40;47;71;0;13;4
+272;PROVENZA;Karol G;1;2022-04-21;2022;Abril;885093467;6587;34;111;Dó sustenido;Maior;87;53;52;66;1;11;5
+273;Princess Diana (with Nicki Minaj);Nicki Minaj, Ice Spice;2;2023-04-14;2023;Abril;104992946;1444;4;148;Lá;Maior;90;74;68;14;0;10;19
+274;Di Que Si;Grupo Marca Registrada, Grupo Frontera;2;2023-02-03;2023;Fevereiro;147290338;356;10;182;Lá;Maior;57;80;59;8;0;6;5
+275;Shivers;Ed Sheeran;1;2021-09-09;2021;Setembro;1302184087;10147;30;141;Ré;Maior;79;82;86;28;0;4;9
+276;Igualito a Mi Ap�;Fuerza Regida, Peso Pluma;2;2022-12-30;2022;Dezembro;158950978;265;6;145;Mi;Menor;76;80;81;19;0;6;9
+277;Shoong! (feat. LISA of BLACKPINK);TAEYANG, Lisa;2;2023-04-25;2023;Abril;76910644;351;9;110;Si;Menor;76;26;70;1;0;41;6
+278;Komang;Raim Laode;1;2022-08-16;2022;Agosto;137123880;158;4;134;Sol;Maior;70;35;41;41;0;10;3
+279;DESPECH�;ROSAL�;1;2022-07-28;2022;Julho;782369383;7613;33;130;Sol;Maior;92;78;62;18;0;6;10
+280;Made You Look;Meghan Trainor;1;2022-10-21;2022;Outubro;502574952;3956;6;145;Lá sustenido;Maior;84;88;53;35;0;8;7
+281;Watch This - ARIZONATEARS Pluggnb Remix;sped up nightcore, ARIZONATEARS, Lil Uzi Vert;3;2023-02-05;2023;Fevereiro;207033255;1638;10;130;Si;Menor;69;36;90;1;10;15;4
+282;No Se Va;Grupo Frontera;1;2022-04-28;2022;Abril;404887295;924;18;173;Não informado;Maior;59;69;53;12;0;23;3
+283;Punto G;Quevedo;1;2022-11-04;2022;Novembro;381161027;1985;35;92;Si;Menor;75;55;76;25;0;10;15
+284;Lovers Rock;TV Girl;1;2014-06-05;2014;Junho;466231982;6339;13;105;Fá;Menor;56;57;87;0;1;10;4
+285;METAMORPHOSIS;INTERWORLD;1;2021-11-25;2021;Novembro;357580552;1561;24;175;Sol;Menor;59;15;64;43;90;12;10
+286;Mami Chula;Quevedo, Jhayco;2;2023-04-27;2023;Abril;61105704;875;4;120;Sol;Menor;80;33;70;22;0;9;4
+287;En Paris;El Chachito, Junior H;2;2022-12-24;2022;Dezembro;198275403;406;5;139;Ré sustenido;Menor;70;77;48;37;0;12;5
+288;Set Me Free Pt.2;Jimin;1;2023-03-17;2023;Março;168448603;340;13;132;Não informado;Menor;59;56;82;12;0;12;6
+289;I Was Never There;The Weeknd, Gesaffelstein;2;2018-03-29;2018;Março;705469769;4188;15;114;Lá sustenido;Maior;32;17;74;14;0;17;3
+290;Don't ever say love me (feat. RM of BTS);RM, Colde;2;2023-05-04;2023;Maio;34502215;105;0;145;Si;Menor;54;19;48;36;0;37;5
+291;Shut Down;BLACKPINK;1;2022-09-16;2022;Setembro;482175240;1524;17;110;Não informado;Maior;82;67;69;0;0;18;4
+292;Gato de Noche;Nengo Flow, Bad Bunny;2;2022-12-22;2022;Dezembro;304118600;2651;30;94;Sol sustenido;Maior;89;61;66;17;0;36;16
+293;Call Out My Name;The Weeknd;1;2018-03-29;2018;Março;1449799467;11087;6;134;Dó sustenido;Maior;45;17;60;21;0;33;4
+294;Like Crazy (English Version);Jimin;1;2023-03-24;2023;Março;173627354;373;19;120;Sol;Maior;62;32;76;0;0;39;4
+295;Rosa Pastel;Jasiel Nu�ez, Peso P;2;2023-02-02;2023;Fevereiro;90025258;200;4;123;Sol;Menor;70;86;68;24;0;11;4
+296;Sunroof;Nicky Youre, Dazy;2;2021-12-03;2021;Dezembro;652704649;3741;17;131;Lá sustenido;Maior;77;84;71;35;0;15;4
+297;Lose Yourself - Soundtrack Version;Eminem;1;2002-01-01;2002;Janeiro;1829992958;32502;21;171;Ré;Maior;70;6;73;1;0;36;26
+298;Superman;Eminem, Dina Rae;2;2002-05-26;2002;Maio;655466831;7615;14;130;Mi;Menor;80;64;76;2;0;20;6
+299;Mas Rica Que Ayer;Mambo Kingz, DJ Luian, Anuel Aa;3;2023-03-02;2023;Março;146409671;1208;34;94;Si;Maior;82;53;67;34;0;9;8
+300;People Pt.2 (feat. IU);IU, Agust D;2;2023-04-07;2023;Abril;95816024;209;4;89;Sol;Menor;73;44;57;39;0;32;6
+301;REMIX EXCLUSIVO;Feid;1;2023-03-17;2023;Março;117206995;1235;9;87;Fá;Menor;65;71;56;4;0;15;20
+302;Arc�ngel: Bzrp Music Sessions, Vol;Arcangel, Bizarrap;2;2023-03-22;2023;Março;100409613;654;3;124;Si;Menor;72;79;78;55;0;15;30
+303;DOGTOOTH;Tyler, The Creator;2;2023-03-27;2023;Março;80758350;1479;0;78;Sol sustenido;Maior;71;80;65;51;0;22;32
+304;10:35;Ti�sto, Tate M;2;2022-11-01;2022;Novembro;325592432;4942;26;120;Sol sustenido;Maior;70;70;79;7;0;18;10
+305;SORRY NOT SORRY;Tyler, The Creator;2;2023-03-31;2023;Março;58473276;709;0;96;Fá sustenido;Menor;48;50;80;40;0;37;20
+306;HAPPY;NF;1;2023-03-25;2023;Março;52722996;660;0;106;Sol;Maior;73;22;86;31;0;12;4
+307;La Bebe;Yng Lvcas;1;2021-12-24;2021;Dezembro;191945597;489;17;170;Ré;Menor;78;75;46;62;0;12;35
+308;I Know - PR1SVX Edit;Kanii, PR1ISVX;2;2023-03-24;2023;Março;77377503;407;0;134;Si;Menor;67;11;76;8;47;30;7
+309;Late Night Talking;Harry Styles;1;2022-05-20;2022;Maio;743693613;7461;8;115;Lá sustenido;Maior;71;90;73;30;0;11;5
+310;Le�;Mar�lia Mendo;1;2022-12-09;2022;Dezembro;267789608;993;4;130;Fá sustenido;Maior;74;79;87;45;0;30;3
+311;Save Your Tears (with Ariana Grande) (Remix);Ariana Grande, The Weeknd;2;2020-03-20;2020;Março;1221813483;9161;5;118;Não informado;Maior;65;63;79;3;0;10;3
+312;Something in the Orange;Zach Bryan;1;2022-04-22;2022;Abril;449701773;3282;12;110;Sol;Maior;59;22;38;42;0;12;3
+313;VOID;Melanie Martinez;1;2023-03-29;2023;Março;67070410;596;0;100;Lá;Maior;72;42;66;18;4;19;4
+314;Dijeron Que No La Iba Lograr;Fuerza Regida, Chino Pacas;2;2023-03-14;2023;Março;116334601;320;6;142;Sol;Menor;70;76;79;26;0;11;7
+315;Midnight Rain;Taylor Swift;1;2022-10-21;2022;Outubro;433356509;2612;4;140;Não informado;Maior;64;18;37;72;0;12;7
+316;If We Ever Broke Up;Mae Stephens;1;2023-02-10;2023;Fevereiro;165584767;2040;4;116;Sol;Maior;90;96;73;62;0;9;4
+317;You Proof;Morgan Wallen;1;2022-05-13;2022;Maio;367814306;2128;9;120;Lá;Maior;73;64;85;25;0;61;3
+318;LA INOCENTE;Feid, Mora;2;2022-04-01;2022;Abril;477033549;2598;37;92;Fá;Menor;76;46;79;31;0;7;6
+319;Malas Decisiones;Kenia OS;1;2022-10-26;2022;Outubro;156214700;542;2;110;Sol sustenido;Menor;81;64;79;5;0;31;3
+320;Murder In My Mind;Kordhell;1;2022-01-21;2022;Janeiro;448843705;2459;20;120;Lá sustenido;Maior;71;57;97;1;0;13;11
+321;Gangsta's Paradise;Coolio, L.V.;2;1995-07-11;1995;Julho;1357608774;10624;17;80;Sol sustenido;Maior;63;40;61;9;0;56;6
+322;CAIRO;Karol G, Ovy On The Drums;2;2022-11-13;2022;Novembro;294352144;2418;26;115;Fá;Menor;95;43;69;47;0;9;31
+323;I Love You So;The Walters;1;2014-11-28;2014;Novembro;972164968;7536;7;76;Lá sustenido;Maior;58;46;67;65;0;13;4
+324;Dark Red;Steve Lacy;1;2017-02-20;2017;Fevereiro;920045682;10431;7;172;Fá sustenido;Maior;60;77;78;45;0;12;6
+325;Say You Won't Let Go;James Arthur;1;2016-09-09;2016;Setembro;2420461338;15722;16;99;Lá sustenido;Maior;40;45;56;69;0;9;5
+326;The Hills;The Weeknd;1;2015-05-27;2015;Maio;1947371785;25744;4;136;Não informado;Menor;36;12;57;9;0;14;8
+327;Heart To Heart;Mac DeMarco;1;2019-05-10;2019;Maio;244658767;1640;0;150;Sol sustenido;Menor;90;64;14;67;35;11;10
+328;Peaches (from The Super Mario Bros. Movie);Jack Black;1;2023-04-07;2023;Abril;68216992;34;0;92;Lá sustenido;Menor;71;41;31;79;0;10;5
+329;Marisola - Remix;Duki, NICKI NICOLE, Cris Mj, Standly, Stars Music Chile;5;2022-12-15;2022;Dezembro;223582566;1845;16;95;Dó sustenido;Maior;77;72;87;17;0;7;5
+330;LOKERA;Brray, Rauw Alejandro, Lyanno;3;2022-07-25;2022;Julho;471819764;3301;30;102;Si;Menor;83;58;83;21;0;10;5
+331;Low;SZA;1;2022-12-09;2022;Dezembro;272377463;1911;0;145;Não informado;Menor;70;34;55;43;0;16;6
+332;Numb;Linkin Park;1;2003-03-24;2003;Março;1361425037;20111;5;110;Lá;Maior;50;24;86;0;0;64;4
+333;Tormenta (feat. Bad Bunny);Gorillaz, Bad Bunny;2;2023-02-24;2023;Fevereiro;149778242;1529;0;95;Não informado;Maior;64;30;77;46;0;38;6
+334;on the street (with J. Cole);j-hope, J. Cole;2;2023-03-03;2023;Março;116599790;615;2;94;Si;Menor;68;81;82;53;0;9;13
+335;One Thing At A Time;Morgan Wallen;1;2022-12-02;2022;Dezembro;148469433;811;4;142;Sol;Maior;61;92;91;0;0;26;3
+336;Miss You;Robin Schulz, Oliver Tree;2;2022-08-05;2022;Agosto;497225336;5730;10;145;Fá sustenido;Menor;59;20;74;1;0;15;5
+337;Ain�t Tha;Morgan Wallen;1;2023-03-03;2023;Março;88791109;356;4;121;Fá sustenido;Menor;64;67;80;0;0;36;3
+338;Thinkin� B;Morgan Wallen;1;2023-03-03;2023;Março;125917280;604;6;140;Ré sustenido;Menor;66;43;76;49;0;12;3
+339;Private Landing (feat. Justin Bieber & Future);Don Toliver, Future, Justin Bieber;3;2023-02-23;2023;Fevereiro;105062254;1190;0;137;Dó sustenido;Menor;84;44;67;8;0;11;6
+340;Everything I Love;Morgan Wallen;1;2023-01-31;2023;Janeiro;95623148;579;0;104;Sol sustenido;Maior;56;72;85;0;0;15;3
+341;Heaven;Niall Horan;1;2023-02-17;2023;Fevereiro;144584800;1553;2;92;Fá;Maior;57;68;76;7;0;33;3
+342;LET GO;Central Cee;1;2022-12-15;2022;Dezembro;298063749;2301;20;146;Ré;Menor;74;51;45;86;0;21;38
+343;Sial;Mahalini;1;2023-01-23;2023;Janeiro;166570053;134;4;120;Ré;Maior;56;20;43;89;0;12;4
+344;I Wrote The Book;Morgan Wallen;1;2023-01-31;2023;Janeiro;83021468;430;0;144;Ré;Maior;68;83;81;9;0;8;4
+345;"Apna Bana Le (From ""Bhediya"")";Arijit Singh, Sachin-Jigar;2;2022-11-05;2022;Novembro;139836056;86;0;94;Lá;Maior;59;44;56;80;0;6;3
+346;SPIT IN MY FACE!;ThxSoMch;1;2022-10-31;2022;Outubro;303216294;629;14;94;Sol sustenido;Maior;73;65;79;5;2;11;6
+347;PLAYA DEL INGL�;Myke Towers, Quevedo;2;2022-12-15;2022;Dezembro;221409663;1701;15;113;Sol;Menor;79;66;74;8;0;11;5
+348;Man Made A Bar (feat. Eric Church);Morgan Wallen, Eric Church;2;2023-03-03;2023;Março;58890931;329;0;148;Mi;Maior;50;49;76;12;0;12;3
+349;Red Ruby Da Sleeze;Nicki Minaj;1;2023-03-03;2023;Março;81419389;1168;0;98;Dó sustenido;Maior;70;29;73;12;0;11;26
+350;Kahani Suno 2.0;Kaifi Khalil;1;2022-05-31;2022;Maio;156777415;162;6;140;Si;Maior;58;26;38;91;0;10;4
+351;Nobody Gets Me;SZA;1;2022-12-09;2022;Dezembro;284908316;2536;6;100;Sol;Maior;36;28;28;81;0;18;3
+352;PERO T�;Karol G, Quevedo;2;2023-02-23;2023;Fevereiro;93438910;387;11;140;Fá sustenido;Maior;86;68;79;39;0;11;29
+353;Hype Boy;NewJeans;1;2022-08-01;2022;Agosto;363472647;892;17;100;Mi;Menor;59;78;94;27;0;29;23
+354;Bloody Mary;Lady Gaga;1;2011-01-01;2011;Janeiro;372476382;3909;0;100;Lá;Menor;59;49;65;2;0;13;3
+355;Monoton�;Ozuna, Shakira;2;2022-10-19;2022;Outubro;380726517;3645;15;132;Não informado;Menor;87;82;70;42;0;21;5
+356;ýýý98 Braves;Morgan Wallen;1;2023-03-03;2023;Março;56533272;282;0;142;Ré;Maior;49;48;67;10;0;26;3
+357;WANDA;Quevedo;1;2023-01-20;2023;Janeiro;175399345;888;22;176;Mi;Menor;72;96;63;25;0;21;7
+358;Thought You Should Know;Morgan Wallen;1;2022-05-06;2022;Maio;203221468;968;4;140;Fá sustenido;Maior;53;51;70;49;0;14;3
+359;In The End;Linkin Park;1;2000-10-24;2000;Outubro;1624165576;25065;6;105;Ré sustenido;Menor;55;40;90;1;0;32;6
+360;Zona De Perigo;Leo Santana;1;2022-12-08;2022;Dezembro;134294498;531;4;135;Fá;Maior;81;97;77;75;0;35;3
+361;Lovezinho;Treyce;1;2022-07-28;2022;Julho;70069745;242;0;128;Mi;Menor;82;61;59;30;0;12;4
+362;I Like You (A Happier Song) (with Doja Cat);Post Malone, Doja Cat;2;2022-06-03;2022;Junho;609293408;5281;14;101;Fá;Maior;74;43;69;12;0;12;7
+363;Neverita;Bad Bunny;1;2022-05-06;2022;Maio;671365962;2590;30;122;Lá sustenido;Maior;88;43;50;7;0;14;5
+364;Vista Al Mar;Quevedo;1;2022-09-08;2022;Setembro;362361576;1769;34;105;Não informado;Menor;76;49;56;80;12;10;13
+365;Sem Alian�a no;MC Xenon, Os Gemeos da Putaria;2;2022-12-23;2022;Dezembro;93587665;454;4;83;Dó sustenido;Maior;53;40;36;73;0;11;33
+366;Enemy (with JID) - from the series Arcane League of Legends;Imagine Dragons, League of Legends, JID, Arcane;4;2021-09-03;2021;Setembro;1223481149;6180;7;77;Si;Menor;72;59;76;24;0;42;28
+367;Revenge;XXXTENTACION;1;2017-08-25;2017;Agosto;1022258230;3600;11;140;Si;Menor;75;18;25;78;0;11;26
+368;Bombonzinho - Ao Vivo;Israel & Rodolffo, Ana Castela;2;2022-11-03;2022;Novembro;263453310;1254;6;158;Dó sustenido;Maior;65;72;95;31;0;92;5
+369;LA CANCI�;J Balvin, Bad Bunny;2;2019-06-28;2019;Junho;1435127549;6398;31;176;Sol;Maior;75;43;65;15;0;11;32
+370;Qu� Ago;Yuridia, Angela Aguilar;2;2022-10-20;2022;Outubro;236857112;660;15;98;Si;Maior;73;88;57;56;0;5;2
+371;Love Again;The Kid Laroi;1;2023-01-27;2023;Janeiro;147538971;1283;0;107;Si;Menor;66;47;40;72;0;11;3
+372;After Hours;The Weeknd;1;2020-02-19;2020;Fevereiro;698086140;8084;6;109;Fá;Menor;66;16;57;10;1;12;3
+373;About Damn Time;Lizzo;1;2022-04-14;2022;Abril;723894473;9021;0;109;Lá sustenido;Menor;84;72;74;10;0;34;7
+374;Born With A Beer In My Hand;Morgan Wallen;1;2023-03-03;2023;Março;34450974;203;0;148;Não informado;Maior;53;61;81;5;0;36;4
+375;ýýýýýýýýýýýýýýýýýýýýý;Fujii Kaze;1;2020-05-20;2020;Maio;403097450;685;14;158;Fá sustenido;Menor;60;52;76;17;0;19;5
+376;Besos Moja2;Wisin & Yandel, ROSAL�;2;2022-09-29;2022;Setembro;309483971;2460;13;94;Fá;Menor;74;64;73;6;0;10;6
+377;Maan Meri Jaan;King;1;2022-10-12;2022;Outubro;319566866;288;6;96;Fá sustenido;Menor;70;40;51;35;0;10;4
+378;Moscow Mule;Bad Bunny;1;2022-05-06;2022;Maio;909001996;4572;33;100;Fá;Menor;80;29;67;29;0;12;3
+379;My Universe;Coldplay, BTS;2;2021-09-24;2021;Setembro;1061966512;6127;13;105;Lá;Maior;58;42;68;1;0;14;4
+380;Devil Don�;Morgan Wallen;1;2023-03-03;2023;Março;32526947;166;0;125;Não informado;Maior;53;32;66;38;0;9;3
+381;LLYLM;ROSAL�;1;2023-01-27;2023;Janeiro;124988687;1838;0;170;Fá sustenido;Menor;56;56;63;13;0;19;27
+382;I'm Not Here To Make Friends;Sam Smith, Calvin Harris, Jessie Reyez;3;2023-01-27;2023;Janeiro;103787664;1890;0;115;Não informado;Maior;70;84;90;17;0;41;6
+383;TRUSTFALL;P!nk;1;2023-01-27;2023;Janeiro;134255790;2098;16;122;Sol sustenido;Maior;64;25;89;0;0;15;9
+384;ANTIFRAGILE;LE SSERAFIM;1;2022-10-17;2022;Outubro;301051721;761;12;105;Lá sustenido;Menor;88;82;80;8;0;11;8
+385;Boy's a liar;PinkPantheress;1;2022-11-30;2022;Novembro;156338624;1225;0;133;Fá;Maior;66;74;84;25;0;21;4
+386;VIBE (feat. Jimin of BTS);TAEYANG, Jimin;2;2023-01-13;2023;Janeiro;152850295;415;2;100;Não informado;Maior;79;60;68;7;0;26;4
+387;Shirt;SZA;1;2022-10-28;2022;Outubro;309653982;3469;0;120;Ré sustenido;Menor;82;55;45;15;3;9;10
+388;Lift Me Up - From Black Panther: Wakanda Forever - Music From and Inspired By;Rihanna;1;2022-10-28;2022;Outubro;297328960;3311;0;177;Lá;Maior;25;17;30;90;0;13;3
+389;STAR WALKIN' (League of Legends Worlds Anthem);Lil Nas X;1;2022-09-22;2022;Setembro;332506354;2616;0;142;Ré;Menor;64;31;72;15;0;9;5
+390;Sex, Drugs, Etc.;Beach Weather;1;2016-11-04;2016;Novembro;480507035;3006;16;144;Mi;Menor;57;47;84;1;1;52;4
+391;Boy With Luv (feat. Halsey);Halsey, BTS;2;2019-04-12;2019;Abril;1065580332;4260;0;120;Si;Menor;65;80;86;9;0;19;10
+392;Hey, Mickey!;Baby Tate;1;2016-09-27;2016;Setembro;122763672;482;0;135;Ré;Maior;92;73;51;55;0;15;6
+393;Calm Down;R�;1;2022-02-09;2022;Fevereiro;445763624;4013;10;107;Si;Maior;81;82;78;38;0;12;4
+394;Jhoome Jo Pathaan;Arijit Singh, Vishal Dadlani, Sukriti Kakar, Vishal-Shekhar, Shekhar Ravjiani, Kumaar;6;2022-12-22;2022;Dezembro;1365184;138;4;105;Sol;Maior;82;62;74;10;0;33;7
+395;Escapism. - Sped Up;RAYE, 070 Shake;2;2022-11-25;2022;Novembro;184308753;1368;0;108;Fá sustenido;Menor;44;38;77;9;0;9;20
+396;Space Song;Beach House;1;2015-01-01;2015;Janeiro;789753877;17852;4;147;Não informado;Menor;51;62;79;22;13;14;3
+397;Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack];BTS, Jung Kook, FIFA Sound;3;2022-11-20;2022;Novembro;323358833;889;20;115;Não informado;Maior;71;34;88;16;0;44;4
+398;Te Felicito;Shakira, Rauw Alejandro;2;2022-04-21;2022;Abril;606361689;4796;9;174;Fá;Maior;70;57;64;23;0;8;32
+399;Mu�;Steve Aoki, Tini, La Joaqui;3;2023-01-12;2023;Janeiro;120972253;658;6;90;Lá sustenido;Menor;68;83;71;3;0;31;8
+400;TV;Billie Eilish;1;2022-07-21;2022;Julho;338564981;3009;2;141;Mi;Menor;41;9;25;84;1;14;4
+401;I'm Not The Only One;Sam Smith;1;2014-01-01;2014;Janeiro;1606986953;17492;3;82;Fá;Maior;68;50;49;56;0;8;4
+402;Heather;Conan Gray;1;2020-03-20;2020;Março;1301799902;6170;7;92;Fá;Maior;47;25;43;62;0;32;3
+403;"Besharam Rang (From ""Pathaan"")";Vishal-Shekhar, Shilpa Rao, Caralisa Monteiro, Kumaar, Vishal Dadlani, Shekhar Ravjiani;6;2022-12-12;2022;Dezembro;140187018;130;4;116;Sol sustenido;Menor;77;65;80;6;0;15;4
+404;One Kiss (with Dua Lipa);Calvin Harris, Dua Lipa;2;2017-06-02;2017;Junho;1897517891;27705;10;124;Lá;Menor;79;59;86;4;0;8;11
+405;Sugar Rush Ride;TOMORROW X TOGETHER;1;2023-01-27;2023;Janeiro;107642809;359;0;125;Lá sustenido;Menor;71;83;89;1;0;17;9
+406;Pink Venom;BLACKPINK;1;2022-08-19;2022;Agosto;551305895;1963;16;90;Não informado;Maior;80;71;69;2;0;27;10
+407;WAIT FOR U (feat. Drake & Tems);Drake, Future, Tems;3;2022-04-27;2022;Abril;556585270;5491;14;83;Dó sustenido;Maior;46;34;64;31;0;7;34
+408;Don't Start Now;Dua Lipa;1;2019-10-31;2019;Outubro;2303033973;27119;0;124;Si;Menor;79;68;79;1;0;10;8
+409;After Dark;Mr.Kitty;1;2014-08-08;2014;Agosto;646886885;1776;14;140;Sol sustenido;Maior;58;4;60;7;41;8;3
+410;Eu Gosto Assim - Ao Vivo;Gustavo Mioto, Mari Fernandez;2;2022-09-16;2022;Setembro;222612678;1473;4;154;Não informado;Maior;64;61;91;15;0;72;4
+411;INDUSTRY BABY (feat. Jack Harlow);Jack Harlow, Lil Nas X;2;2021-07-23;2021;Julho;1814349763;13315;0;150;Ré sustenido;Menor;74;89;70;2;0;5;6
+412;MIDDLE OF THE NIGHT;Elley Duh�;1;2020-01-10;2020;Janeiro;872137015;4057;8;186;Mi;Menor;41;9;61;2;0;12;5
+413;Atlantis;Seafret;1;2015-04-22;2015;Abril;571386359;3045;6;166;Sol sustenido;Menor;40;23;48;5;0;12;3
+414;PUNTO 40;Baby Rasta, Rauw Alejandro;2;2022-09-22;2022;Setembro;304079786;3006;12;107;Não informado;Maior;87;20;83;0;4;31;9
+415;Evoque Prata;DJ Escobar, MC MENOR SG, MC MENOR HR;3;2022-09-09;2022;Setembro;174006928;852;0;87;Sol;Maior;87;52;52;31;0;28;24
+416;How Do I Say Goodbye;Dean Lewis;1;2022-08-05;2022;Agosto;284785823;2163;15;82;Sol sustenido;Maior;40;39;64;21;0;7;7
+417;Blind;SZA;1;2022-12-09;2022;Dezembro;163284000;1484;0;114;Lá;Menor;46;60;28;91;0;21;4
+418;Die For You;Joji;1;2022-11-04;2022;Novembro;246390068;1703;0;148;Sol sustenido;Maior;47;15;52;38;13;29;5
+419;Doja;Central Cee;1;2022-07-20;2022;Julho;482257456;4169;44;140;Fá sustenido;Maior;91;97;57;38;0;40;29
+420;Gatita;Bellakath;1;2022-10-03;2022;Outubro;168684524;1054;0;101;Sol;Maior;90;76;81;15;24;33;6
+421;Rumble;Skrillex, Flowdan, Fred again..;3;2022-01-17;2022;Janeiro;78489819;2849;0;140;Dó sustenido;Menor;81;6;84;5;23;6;6
+422;Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage];Travis Scott, 21 Savage, Metro Boomin;3;2022-12-02;2022;Dezembro;195516622;1602;0;88;Sol;Menor;49;24;66;19;0;18;29
+423;Yonaguni;Bad Bunny;1;2021-06-04;2021;Junho;1260594497;9644;28;180;Dó sustenido;Maior;64;44;65;28;0;14;12
+424;Super Freaky Girl;Nicki Minaj;1;2022-08-12;2022;Agosto;428685680;4827;0;133;Ré;Maior;95;91;89;6;0;31;24
+425;Running Up That Hill (A Deal With God);Kate Bush;1;1985-09-16;1985;Setembro;1024858327;21811;0;108;Lá sustenido;Menor;63;20;55;72;0;6;6
+426;Dream On;Aerosmith;1;1973-01-05;1973;Janeiro;838586769;168;0;80;Fá;Menor;39;24;43;39;0;23;3
+427;Limbo;Freddie Dredd;1;2022-08-11;2022;Agosto;199386237;688;0;75;Si;Menor;80;46;62;3;6;11;46
+428;Where Are You Now;Lost Frequencies, Calum Scott;2;2021-07-30;2021;Julho;972509632;10565;44;121;Fá sustenido;Menor;67;26;64;52;0;17;10
+429;WORTH NOTHING;Twisted, Oliver Tree;2;2022-09-28;2022;Setembro;213438580;1612;0;140;Ré;Menor;58;17;62;18;0;20;8
+430;Bad Habits;Ed Sheeran;1;2020-09-03;2020;Setembro;1555511105;12755;8;126;Si;Menor;81;59;90;5;0;36;3
+431;KICK BACK;Kenshi Yonezu;1;2022-10-12;2022;Outubro;210038833;574;4;102;Dó sustenido;Maior;58;29;94;0;0;9;11
+432;Evergreen (You Didn�t Deserve Me A;Omar Apollo;1;2022-04-08;2022;Abril;227918678;2499;0;82;Lá;Maior;70;31;34;60;1;11;4
+433;Good Days;SZA;1;2020-12-24;2020;Dezembro;826623384;10426;2;121;Dó sustenido;Menor;46;53;78;23;0;72;6
+434;Levitating (feat. DaBaby);Dua Lipa, DaBaby;2;2020-03-27;2020;Março;1802514301;15894;8;103;Fá sustenido;Menor;70;92;83;1;0;7;6
+435;Woman;Doja Cat;1;2021-06-25;2021;Junho;1329090101;9424;0;108;Fá;Menor;82;88;76;9;0;12;9
+436;Shut up My Moms Calling - (Sped Up);Hotel Ugly;1;2022-09-14;2022;Setembro;181831132;713;7;85;Fá;Menor;65;36;47;31;0;12;10
+437;Ferrari;James Hype, Miggy Dela Rosa;2;2022-03-14;2022;Março;462791599;7758;28;125;Dó sustenido;Menor;84;70;69;1;0;5;5
+438;You're On Your Own, Kid;Taylor Swift;1;2022-10-21;2022;Outubro;348647203;2537;2;120;Ré;Maior;69;40;39;41;0;13;6
+439;"Kesariya (From ""Brahmastra"")";Pritam, Arijit Singh, Amitabh Bhattacharya;3;2022-07-17;2022;Julho;366599607;292;6;94;Não informado;Maior;58;44;57;57;0;10;3
+440;Agudo M�gi;Styrx, utku INC, Thezth;3;1930-01-01;1930;Janeiro;90598517;323;0;130;Fá sustenido;Menor;65;49;80;22;4;7;5
+441;Payphone;Maroon 5, Wiz Khalifa;2;2012-01-01;2012;Janeiro;1479264469;14143;4;110;Mi;Maior;74;51;74;2;0;29;4
+442;All I Want for Christmas Is You;Mariah Carey;1;1994-10-28;1994;Outubro;1449779435;25653;0;150;Sol;Maior;34;33;63;16;0;7;4
+443;Last Christmas;Wham!;1;1984-01-01;1984;Janeiro;1159176109;22153;0;107;Si;Menor;74;88;65;28;0;46;3
+444;Rockin' Around The Christmas Tree;Brenda Lee;1;1958-01-01;1958;Janeiro;769213520;14994;0;140;Sol sustenido;Maior;70;85;41;71;0;45;5
+445;Jingle Bell Rock;Bobby Helms;1;1957-01-01;1957;Janeiro;741301563;10326;0;119;Ré;Maior;74;78;37;84;0;6;3
+446;It's Beginning To Look A Lot Like Christmas;Michael Bubl�;1;2011-10-14;2011;Outubro;807561936;12353;0;93;Mi;Maior;35;38;23;91;0;29;3
+447;Santa Tell Me;Ariana Grande;1;2013-12-13;2013;Dezembro;834129063;9408;0;133;Sol;Maior;46;53;63;5;0;30;18
+448;It's the Most Wonderful Time of the Year;Andy Williams;1;1963-10-14;1963;Outubro;663832097;8879;0;202;Sol;Maior;24;76;60;77;0;12;4
+449;Let It Snow! Let It Snow! Let It Snow!;Dean Martin;1;1959-11-16;1959;Novembro;446390129;6512;0;134;Dó sustenido;Maior;45;72;24;91;0;18;4
+450;Snowman;Sia;1;2017-01-01;2017;Janeiro;690104769;5140;0;105;Dó sustenido;Maior;72;33;51;48;0;9;3
+451;Underneath the Tree;Kelly Clarkson;1;2013-10-25;2013;Outubro;485285717;6596;0;160;Sol sustenido;Maior;51;69;81;0;0;21;5
+452;Feliz Navidad;Jos� Felic;1;1970-11-01;1970;Novembro;520034544;3788;0;148;Ré;Maior;50;96;82;47;0;34;4
+453;Holly Jolly Christmas;Michael Bubl�;1;2011-10-14;2011;Outubro;476244795;7655;0;151;Sol;Maior;65;70;47;87;0;9;4
+454;Mistletoe;Justin Bieber;1;2011-01-01;2011;Janeiro;629173063;9577;0;162;Fá sustenido;Menor;67;88;54;51;0;9;4
+455;Sleigh Ride;The Ronettes;1;1963-11-22;1963;Novembro;404664135;10114;0;92;Ré;Maior;53;84;77;40;0;32;3
+456;Seek & Destroy;SZA;1;2022-12-09;2022;Dezembro;98709329;1007;0;152;Dó sustenido;Maior;65;35;65;44;18;21;7
+457;Love Language;SZA;1;2022-12-09;2022;Dezembro;110849052;1127;0;65;Lá;Menor;71;55;26;85;0;13;8
+458;Happy Xmas (War Is Over);John Lennon, The Harlem Community Choir, The Plastic Ono Band, Yoko Ono;4;1971-12-01;1971;Dezembro;460492795;10829;0;147;Ré;Maior;33;39;61;32;0;77;3
+459;Used (feat. Don Toliver);SZA, Don Toliver;2;2022-12-08;2022;Dezembro;94005786;1042;0;150;Lá sustenido;Menor;73;71;69;53;0;32;9
+460;A Holly Jolly Christmas - Single Version;Burl Ives;1;1952-01-01;1952;Janeiro;395591396;7930;0;140;Não informado;Maior;67;81;36;64;0;15;3
+461;The Christmas Song (Merry Christmas To You) - Remastered 1999;Nat King Cole;1;1946-11-01;1946;Novembro;389771964;11500;0;139;Dó sustenido;Maior;36;22;15;84;0;11;4
+462;Wonderful Christmastime - Edited Version / Remastered 2011;Paul McCartney;1;1979-11-16;1979;Novembro;403939487;1685;0;95;Si;Maior;75;74;58;36;0;9;3
+463;Do They Know It's Christmas? - 1984 Version;Band Aid;1;1984-11-25;1984;Novembro;481697415;14169;0;115;Não informado;Maior;60;23;57;0;2;27;3
+464;Ghost in the Machine (feat. Phoebe Bridgers);SZA, Phoebe Bridgers;2;2022-12-09;2022;Dezembro;110073250;1634;0;125;Fá sustenido;Maior;62;59;43;84;3;11;5
+465;Special;SZA;1;2022-12-09;2022;Dezembro;88092256;906;0;76;Não informado;Maior;60;19;20;78;0;11;5
+466;Merry Christmas Everyone;Shakin' Stevens;1;1984-01-01;1984;Janeiro;351636786;1087;0;101;Dó sustenido;Menor;72;91;87;14;0;13;3
+467;Let It Snow! Let It Snow! Let It Snow!;Frank Sinatra, B. Swanson Quartet;2;1950-01-01;1950;Janeiro;473248298;10585;0;143;Ré;Maior;60;86;32;88;0;34;6
+468;SOS;SZA;1;2022-12-09;2022;Dezembro;73981293;827;0;119;Sol;Menor;51;51;66;67;0;9;23
+469;Open Arms (feat. Travis Scott);SZA, Travis Scott;2;2022-12-08;2022;Dezembro;155653938;1420;4;78;Lá;Maior;67;22;59;76;1;15;16
+470;White Christmas;Bing Crosby, John Scott Trotter & His Orchestra, Ken Darby Singers;3;1942-01-01;1942;Janeiro;395591396;11940;0;96;Lá;Maior;23;19;25;91;0;40;3
+471;Driving Home for Christmas - 2019 Remaster;Chris Rea;1;1986-01-01;1986;Janeiro;429504768;888;0;180;Lá;Maior;51;87;58;36;0;18;4
+472;Christmas (Baby Please Come Home);Darlene Love;1;1963-11-22;1963;Novembro;242767149;9122;0;126;Ré sustenido;Maior;34;35;76;39;0;8;5
+473;Gone Girl;SZA;1;2022-12-09;2022;Dezembro;65362788;892;0;150;Fá;Maior;43;42;44;57;0;15;6
+474;F2F;SZA;1;2022-12-09;2022;Dezembro;67540165;989;0;90;Ré;Maior;53;47;74;9;0;34;4
+475;Notice Me;SZA;1;2022-12-09;2022;Dezembro;62019074;819;0;160;Fá;Maior;72;78;68;28;0;11;12
+476;Merry Christmas;Ed Sheeran, Elton John;2;2017-11-10;2017;Novembro;135723538;2209;0;114;Não informado;Maior;59;60;94;24;0;10;4
+477;It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra);Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra;3;1958-01-01;1958;Janeiro;295998468;6290;0;113;Sol;Maior;73;72;32;77;0;15;5
+478;My Only Wish (This Year);Britney Spears;1;2000-11-07;2000;Novembro;261116938;6952;0;147;Não informado;Maior;67;69;72;17;0;19;3
+479;Antidepresan;Mabel Matiz, Mert Demir;2;2022-11-04;2022;Novembro;136689549;313;2;100;Si;Menor;70;92;59;3;0;10;3
+480;Wild Flower (with youjeen);RM;1;2022-12-02;2022;Dezembro;135611421;353;2;155;Sol sustenido;Maior;49;42;77;3;0;12;9
+481;I Hate U;SZA;1;2021-12-03;2021;Dezembro;356709897;4094;0;107;Sol;Menor;54;41;39;51;0;11;16
+482;Raindrops (Insane) [with Travis Scott];Travis Scott, Metro Boomin;2;2022-12-02;2022;Dezembro;110649992;880;0;112;Sol sustenido;Maior;80;15;54;9;0;38;5
+483;SPIT IN MY FACE!;ThxSoMch;1;2022-10-31;2022;Outubro;301869854;573;0;166;Dó sustenido;Maior;70;57;57;9;20;11;7
+484;Deck The Hall - Remastered 1999;Nat King Cole;1;1959-01-01;1959;Janeiro;127027715;3299;0;107;Fá sustenido;Menor;69;96;36;81;0;8;4
+485;Smoking on my Ex Pack;SZA;1;2022-12-09;2022;Dezembro;57144458;811;0;81;Sol sustenido;Maior;47;33;68;24;0;22;38
+486;Conceited;SZA;1;2022-12-09;2022;Dezembro;56870689;899;0;150;Dó sustenido;Maior;79;77;46;5;0;11;7
+487;Snow On The Beach (feat. Lana Del Rey);Taylor Swift, Lana Del Rey;2;2022-10-21;2022;Outubro;323437194;2415;0;110;Lá;Maior;66;19;32;69;0;12;4
+488;Maroon;Taylor Swift;1;2022-10-21;2022;Outubro;317726339;2304;0;108;Sol;Maior;64;4;40;6;0;10;6
+489;Tubar�o Te;Dj LK da Esc�cia, Tchakabum, mc jhenny, M;4;2022-09-28;2022;Setembro;116144341;1003;0;130;Mi;Menor;89;48;74;30;0;7;36
+490;Bejeweled;Taylor Swift;1;2022-10-21;2022;Outubro;328207708;2699;0;164;Sol;Maior;70;39;56;6;0;9;7
+491;Tarot;Bad Bunny, Jhay Cortez;2;2022-05-06;2022;Maio;608228647;2482;20;114;Si;Menor;80;42;68;2;0;66;4
+492;You Make It Feel Like Christmas (feat. Blake Shelton);Gwen Stefani, Blake Shelton;2;2005-09-20;2005;Setembro;180577478;2577;0;93;Fá;Maior;63;93;88;1;0;12;4
+493;Desesperados;Chencho Corleone, Rauw Alejandro;2;2021-06-25;2021;Junho;809306935;6821;34;90;Dó sustenido;Menor;87;51;69;36;0;9;8
+494;Too Late;SZA;1;2022-12-08;2022;Dezembro;49262961;714;0;128;Si;Maior;45;35;68;78;0;39;8
+495;Party;Bad Bunny, Rauw Alejandro;2;2022-05-06;2022;Maio;614555082;3185;4;97;Lá;Maior;83;47;80;2;0;24;9
+496;Run Rudolph Run - Single Version;Chuck Berry;1;1958-01-01;1958;Janeiro;245350949;8612;0;152;Sol;Menor;69;94;71;79;0;7;8
+497;Jingle Bells - Remastered 1999;Frank Sinatra;1;1957-01-01;1957;Janeiro;178660459;4326;0;175;Sol sustenido;Maior;51;94;34;73;0;10;5
+498;Far;SZA;1;2022-12-09;2022;Dezembro;51641685;680;0;116;Ré;Maior;61;48;55;67;0;16;8
+499;On Time (with John Legend);John Legend, Metro Boomin;2;2022-12-02;2022;Dezembro;78139948;398;0;80;Fá;Menor;33;51;59;76;0;44;6
+500;GAT�;Maldy, Karol G;2;2022-08-25;2022;Agosto;322336177;3328;13;93;Si;Menor;63;34;86;26;0;21;39
+501;ýýýabcdefu;Gayle;1;2021-08-13;2021;Agosto;1007612429;7215;0;122;Mi;Maior;70;42;54;30;0;37;5
+502;Sacrifice;The Weeknd;1;2022-01-07;2022;Janeiro;326792833;4440;0;122;Sol;Maior;70;91;79;3;0;7;10
+503;Is There Someone Else?;The Weeknd;1;2022-01-07;2022;Janeiro;391251368;2881;6;135;Lá;Menor;70;60;58;4;0;16;3
+504;Fingers Crossed;Lauren Spencer Smith, Lauren Spencer Smith, Lauren Spencer Smith;3;2022-01-05;2022;Janeiro;349585590;2235;0;109;Fá;Maior;60;45;47;62;0;31;5
+505;Out of Time;The Weeknd;1;2022-01-07;2022;Janeiro;339659802;3711;0;93;Não informado;Menor;65;82;74;27;0;32;5
+506;Do It To It;Cherish, ACRAZE;2;2021-08-20;2021;Agosto;674772936;12403;0;125;Si;Menor;85;64;81;2;5;7;9
+507;We Don't Talk About Bruno;Adassa, Mauro Castillo, Stephanie Beatriz, Encanto - Cast, Rhenzy Feliz, Diane Guerrero, Carolina Gaitan;7;2021-11-19;2021;Novembro;432719968;2785;0;206;Não informado;Menor;58;83;45;36;0;11;8
+508;Pepas;Farruko;1;2021-06-24;2021;Junho;1309887447;14114;17;130;Sol;Maior;76;44;77;1;0;13;3
+509;How Do I Make You Love Me?;The Weeknd;1;2022-01-07;2022;Janeiro;119238316;1915;0;121;Sol;Menor;80;62;51;2;0;9;8
+510;Gasoline;The Weeknd;1;2022-01-07;2022;Janeiro;116903579;2297;0;123;Fá sustenido;Menor;74;35;73;0;0;21;5
+511;Infinity;Jaymes Young;1;2017-06-23;2017;Junho;888046992;4375;0;122;Si;Menor;67;50;67;15;0;30;4
+512;Less Than Zero;The Weeknd;1;2022-01-07;2022;Janeiro;200660871;2800;0;143;Não informado;Maior;53;50;79;0;0;8;3
+513;Take My Breath;The Weeknd;1;2021-08-06;2021;Agosto;130655803;2597;0;121;Lá sustenido;Menor;70;35;77;1;0;26;4
+514;good 4 u;Olivia Rodrigo;1;2021-05-14;2021;Maio;1887039593;15563;6;166;Fá sustenido;Menor;56;68;66;28;0;11;18
+515;Here We Go� Again (feat. Tyler, the Cr;The Weeknd, Tyler, The Creator;3;2022-01-07;2022;Janeiro;88103848;1420;0;135;Dó sustenido;Maior;41;27;64;36;0;60;3
+516;Best Friends;The Weeknd;1;2022-01-07;2022;Janeiro;101114984;1292;0;87;Mi;Menor;49;49;59;44;0;35;21
+517;Kiss Me More (feat. SZA);SZA, Doja Cat;2;2021-04-09;2021;Abril;1575467011;15867;0;111;Sol sustenido;Maior;77;74;66;30;0;13;3
+518;I Heard You're Married (feat. Lil Wayne);The Weeknd, Lil Wayne;2;2022-01-07;2022;Janeiro;91656026;1178;0;110;Ré;Maior;75;85;84;10;0;31;19
+519;Need To Know;Doja Cat;1;2021-06-11;2021;Junho;1042568408;6672;0;130;Dó sustenido;Maior;66;19;61;30;0;9;7
+520;MONTERO (Call Me By Your Name);Lil Nas X;1;2020-09-18;2020;Setembro;1735441776;12329;0;179;Sol sustenido;Menor;61;76;51;30;0;38;15
+521;love nwantiti (ah ah ah);Ckay;1;2019-07-26;2019;Julho;726837877;5669;2;93;Fá;Menor;74;53;73;61;0;13;4
+522;Dawn FM;The Weeknd;1;2022-01-07;2022;Janeiro;53933526;811;0;78;Lá;Menor;27;10;49;62;0;49;5
+523;Surface Pressure;Jessica Darrow;1;2021-11-19;2021;Novembro;267758538;1756;0;180;Ré;Maior;65;37;58;2;0;4;31
+524;Starry Eyes;The Weeknd;1;2022-01-07;2022;Janeiro;74601456;1014;0;86;Lá;Menor;28;13;41;50;0;19;3
+525;THATS WHAT I WANT;Lil Nas X;1;2021-09-17;2021;Setembro;920797189;7963;0;88;Dó sustenido;Menor;74;55;85;1;0;5;22
+526;One Right Now (with The Weeknd);The Weeknd, Post Malone;2;2021-11-05;2021;Novembro;539595276;4771;0;97;Dó sustenido;Maior;68;72;78;4;0;7;5
+527;Beggin;M�ne;1;2017-12-08;2017;Dezembro;1367810478;8559;0;134;Si;Menor;71;59;80;13;0;36;5
+528;Mon Amour - Remix;Aitana, zzoilo;2;2020-09-21;2020;Setembro;578207856;3221;2;116;Ré;Maior;75;36;76;12;0;10;10
+529;Lo Siento BB:/ (with Bad Bunny & Julieta Venegas);Julieta Venegas, Bad Bunny, Tainy;3;2021-10-05;2021;Outubro;775542072;3423;26;170;Mi;Menor;64;14;70;9;0;9;8
+530;MONEY;Lisa;1;2021-09-10;2021;Setembro;863625566;2566;13;140;Dó sustenido;Menor;83;40;55;16;0;14;23
+531;The Motto;Ti�sto, Ava;2;2021-11-04;2021;Novembro;656013912;9151;6;118;Sol;Menor;75;46;76;3;0;9;4
+532;Happier Than Ever;Billie Eilish;1;2021-07-30;2021;Julho;1056760045;8476;0;65;Não informado;Maior;31;31;24;76;0;14;4
+533;Moth To A Flame (with The Weeknd);The Weeknd, Swedish House Mafia;2;2021-10-22;2021;Outubro;611994237;7495;17;120;Não informado;Menor;56;16;67;0;0;11;4
+534;traitor;Juan Cruz Toledo, Huilen Toledo;2;2021-05-21;2021;Maio;1230855859;5257;6;176;Ré sustenido;Maior;29;12;33;68;0;12;5
+535;Toxic;BoyWithUke;1;2021-09-10;2021;Setembro;582981380;1795;0;180;Sol sustenido;Menor;59;69;61;84;0;46;36
+536;drivers license;Olivia Rodrigo;1;2021-01-08;2021;Janeiro;1858144199;12685;3;144;Lá sustenido;Maior;59;21;43;76;0;10;7
+537;Malvad�;Xam�, Gustah, Neo B;3;2021-11-30;2021;Novembro;240684449;648;1;133;Fá sustenido;Menor;82;52;61;38;0;14;27
+538;All Too Well (10 Minute Version) (Taylor's Version) (From The Vault);Taylor Swift;1;2021-11-12;2021;Novembro;583687007;4635;5;93;Não informado;Maior;63;21;52;28;0;9;3
+539;Don�t Break My;The Weeknd;1;2022-01-07;2022;Janeiro;63803529;1184;0;122;Lá sustenido;Maior;77;25;62;34;0;23;3
+540;Oh My God;Adele;1;2021-11-19;2021;Novembro;466214729;4431;0;88;Dó sustenido;Maior;53;55;73;9;0;3;5
+541;Entre Nosotros (Remix) [con Nicki Nicole];Lit Killah, Maria Becerra, Tiago pzk, NICKI NICOLE;4;2022-01-05;2022;Janeiro;236940480;759;3;170;Fá;Menor;70;61;44;40;0;37;4
+542;A Tale By Quincy;The Weeknd;1;2022-01-07;2022;Janeiro;41924466;733;0;94;Fá;Menor;46;55;50;71;0;10;11
+543;I AM WOMAN;Emmy Meli;1;2021-11-18;2021;Novembro;225259194;2795;0;170;Lá sustenido;Maior;65;46;47;12;0;13;16
+544;Medallo;Justin Quiles, Lenny Tav�rez, BL;3;2021-10-27;2021;Outubro;393230256;2780;2;90;Mi;Menor;79;79;70;57;0;66;8
+545;It'll Be Okay;Shawn Mendes;1;2021-12-01;2021;Dezembro;287201015;1950;0;78;Sol;Maior;40;7;29;62;0;9;3
+546;Softcore;The Neighbourhood;1;2018-03-09;2018;Março;599770206;3947;12;94;Ré;Maior;57;36;58;5;0;15;3
+547;Super Gremlin;Kodak Black;1;2021-10-30;2021;Outubro;342779426;2551;0;73;Ré;Maior;83;11;41;0;0;36;14
+548;Volv�;Aventura, Bad Bunny;2;2021-08-03;2021;Agosto;673801126;5375;10;176;Dó sustenido;Maior;73;79;86;42;0;7;18
+549;Todo De Ti;Rauw Alejandro;1;2020-11-02;2020;Novembro;1168642797;11975;8;128;Ré sustenido;Menor;81;57;63;40;1;10;4
+550;Love Nwantiti - Remix;Ckay, AX'EL, Dj Yo!;3;2019-08-30;2019;Agosto;540539717;2696;0;120;Sol sustenido;Maior;58;44;60;44;9;5;6
+551;Smokin Out The Window;Bruno Mars, Anderson .Paak, Silk Sonic;3;2021-11-05;2021;Novembro;383550148;4963;0;82;Ré;Maior;63;85;62;6;0;35;4
+552;Meet Me At Our Spot;THE ANXIETY, Willow, Tyler Cole;3;2020-03-13;2020;Março;530511203;6734;0;95;Ré;Maior;77;40;47;2;0;9;3
+553;Every Angel is Terrifying;The Weeknd;1;2022-01-07;2022;Janeiro;37307967;715;0;118;Não informado;Maior;44;52;94;11;0;4;29
+554;Tacones Rojos;Sebastian Yatra;1;2021-10-22;2021;Outubro;510876816;3047;9;123;Si;Menor;75;93;86;8;0;14;3
+555;Peaches (feat. Daniel Caesar & Giveon);Justin Bieber, Daniel Caesar, Giveon;3;2021-03-19;2021;Março;1445941661;14140;0;90;Não informado;Maior;63;49;68;38;0;42;18
+556;Dakiti;Bad Bunny, Jhay Cortez;2;2020-10-30;2020;Outubro;1763363713;11215;21;110;Mi;Menor;73;14;57;40;0;11;5
+557;Tiago PZK: Bzrp Music Sessions, Vol. 48;Bizarrap, Tiago pzk;2;2021-12-29;2021;Dezembro;374191487;1678;12;96;Dó sustenido;Menor;66;76;82;47;0;10;32
+558;L�;Stromae;1;2022-01-09;2022;Janeiro;108809090;2035;0;88;Ré;Menor;56;58;55;35;0;23;11
+559;Nost�l;Chris Brown, Rvssian, Rauw Alejandro;3;2021-09-08;2021;Setembro;436695353;2780;2;98;Lá;Menor;73;60;85;17;0;24;5
+560;Better Days (NEIKED x Mae Muller x Polo G);NEIKED, Mae Muller, Polo G;3;2021-09-24;2021;Setembro;421040617;4091;0;110;Não informado;Menor;72;67;68;0;0;14;4
+561;Life Goes On;Oliver Tree;1;2020-07-17;2020;Julho;501541661;2868;0;80;Não informado;Maior;70;57;49;19;0;12;8
+562;Sad Girlz Luv Money Remix (feat. Kali Uchis);Kali Uchis, Amaarae, Moliy;3;2021-09-16;2021;Setembro;354065229;3643;0;110;Dó sustenido;Menor;86;31;53;43;0;11;6
+563;Butter;BTS;1;2021-05-21;2021;Maio;1143647827;4779;6;110;Sol sustenido;Maior;79;70;36;0;0;6;11
+564;pushin P (feat. Young Thug);Young Thug, Future, Gunna;3;2022-01-07;2022;Janeiro;311395144;3517;0;78;Dó sustenido;Menor;77;49;42;1;1;13;19
+565;You Right;Doja Cat, The Weeknd;2;2021-06-24;2021;Junho;672656250;5073;0;129;Sol sustenido;Maior;83;44;62;2;0;8;6
+566;deja vu;Olivia Rodrigo;1;2021-04-01;2021;Abril;1256880657;7545;4;181;Lá;Maior;44;22;60;61;0;42;9
+567;Dynamite;BTS;1;2020-08-21;2020;Agosto;1692897992;8528;5;114;Fá sustenido;Menor;75;74;77;1;0;9;10
+568;TO THE MOON;Jnr Choi;1;2021-11-05;2021;Novembro;245095641;2979;0;144;Ré;Maior;74;39;65;5;1;11;35
+569;Lost in the Fire;The Weeknd, Gesaffelstein;2;2019-01-11;2019;Janeiro;686734357;7731;2;101;Ré;Maior;66;18;68;9;0;12;4
+570;Salimo de Noche;Trueno, Tiago pzk;2;2021-10-21;2021;Outubro;261414174;1057;0;84;Ré;Maior;67;78;63;29;0;12;5
+571;Volando - Remix;Sech, Bad Bunny, Mora;3;2021-07-08;2021;Julho;610045621;3272;19;154;Fá sustenido;Maior;66;63;69;21;0;11;7
+572;Leave The Door Open;Bruno Mars, Anderson .Paak, Silk Sonic;3;2021-03-05;2021;Março;1115880852;14417;0;148;Fá;Maior;59;72;62;18;0;9;3
+573;Knife Talk (with 21 Savage ft. Project Pat);Drake, Project Pat, 21 Savage;3;2021-09-03;2021;Setembro;594482982;5199;0;146;Fá;Menor;85;22;37;13;0;7;30
+574;Don't Be Shy;Ti�sto, Kar;2;2021-08-01;2021;Agosto;566954746;6026;0;120;Si;Menor;77;51;79;20;0;26;6
+575;LA FAMA (with The Weeknd);The Weeknd, ROSAL�;2;2021-11-11;2021;Novembro;374706940;4640;3;136;Não informado;Menor;77;82;30;95;0;13;5
+576;The Family Madrigal;Olga Merediz, Stephanie Beatriz, Encanto - Cast;3;2021-11-19;2021;Novembro;184937148;1150;0;141;Dó sustenido;Maior;59;56;63;12;0;6;36
+577;Phantom Regret by Jim;The Weeknd;1;2022-01-07;2022;Janeiro;31959571;768;0;108;Lá;Menor;46;23;48;75;30;14;4
+578;Dos Oruguitas;Sebastian Yatra;1;2021-11-19;2021;Novembro;167076418;925;0;94;Não informado;Maior;42;47;36;76;0;9;5
+579;Freaks;Surf Curse;1;2015-05-10;2015;Maio;824420218;3006;3;180;Lá;Maior;35;41;94;0;63;5;5
+580;Acapulco;Jason Derulo;1;2021-09-01;2021;Setembro;363467642;3098;0;122;Lá sustenido;Maior;77;51;79;5;0;16;5
+581;Daddy Issues;The Neighbourhood;1;2015-10-30;2015;Outubro;1127468248;9771;4;85;Lá sustenido;Maior;59;33;52;7;15;12;3
+582;thought i was playing;21 Savage, Gunna;2;2022-01-07;2022;Janeiro;60680939;807;0;148;Dó sustenido;Maior;68;29;73;0;0;7;7
+583;ELEVEN;IVE;1;2021-12-01;2021;Dezembro;247737946;521;1;120;Lá;Maior;83;59;73;6;0;5;11
+584;Mood (feat. Iann Dior);24kgoldn, Iann Dior;2;2020-07-24;2020;Julho;1699402402;12854;0;91;Sol;Menor;70;76;72;22;0;27;4
+585;What Else Can I Do?;Stephanie Beatriz, Diane Guerrero;2;2021-11-19;2021;Novembro;154797871;802;0;120;Mi;Maior;72;54;71;26;0;10;4
+586;DANCE CRIP;Trueno;1;2021-11-17;2021;Novembro;198883004;731;0;106;Não informado;Maior;86;86;79;11;0;8;9
+587;Miserable Man;David Kushner;1;2022-01-07;2022;Janeiro;124407432;788;0;110;Lá sustenido;Maior;63;31;35;93;0;29;3
+588;happier;Olivia Rodrigo;1;2021-05-21;2021;Maio;850608354;3069;4;169;Fá sustenido;Maior;39;36;45;81;0;8;13
+589;Praise God;Kanye West;1;2021-08-29;2021;Agosto;376333030;4651;0;118;Dó sustenido;Maior;80;21;55;1;0;26;17
+590;Get Into It (Yuh);Doja Cat;1;2021-06-25;2021;Junho;516784627;4999;0;92;Sol sustenido;Menor;91;79;66;32;0;9;16
+591;Before You Go;Lewis Capaldi;1;2019-11-01;2019;Novembro;1608045237;8327;24;112;Ré sustenido;Maior;45;19;60;63;0;9;6
+592;Sky;Playboi Carti;1;2020-12-25;2020;Dezembro;506778838;3297;3;140;Ré;Maior;79;56;91;26;0;13;21
+593;Rolling in the Deep;Adele;1;2010-11-29;2010;Novembro;1472799873;35684;6;105;Sol sustenido;Maior;73;52;76;13;0;5;3
+594;Sobrio;Maluma;1;2021-07-08;2021;Julho;513643924;3506;10;178;Fá;Maior;76;63;77;14;0;15;22
+595;Peru;Ed Sheeran, Fireboy DML;2;2021-12-23;2021;Dezembro;261286503;2999;0;108;Sol;Menor;96;71;42;57;0;8;9
+596;favorite crime;Olivia Rodrigo;1;2021-05-21;2021;Maio;783706581;3681;0;173;Lá;Maior;40;19;29;86;0;34;4
+597;Thunder;Prezioso, Gabry Ponte, LUM!X;3;2021-05-07;2021;Maio;422691058;4846;10;101;Dó sustenido;Maior;67;40;90;3;0;34;6
+598;The Business;Ti�;1;2020-01-01;2020;Janeiro;1062345656;14311;0;120;Sol sustenido;Menor;80;24;62;41;2;11;23
+599;positions;Ariana Grande;1;2020-10-23;2020;Outubro;1252563873;8207;0;144;Não informado;Maior;73;66;80;44;0;9;12
+600;I WANNA BE YOUR SLAVE;M�ne;1;2021-03-19;2021;Março;851070493;4873;0;133;Dó sustenido;Maior;75;96;61;0;0;18;4
+601;Vai L� Em Casa;Mar�lia Mendon�a, George Henrique &;2;2021-10-22;2021;Outubro;263894529;772;0;158;Sol sustenido;Menor;46;62;83;53;0;97;28
+602;The Feels;TWICE;1;2021-10-01;2021;Outubro;345903614;1150;0;120;Lá;Maior;81;92;90;9;0;8;7
+603;HEARTBREAK ANNIVERSARY;Giveon;1;2020-02-21;2020;Fevereiro;951637566;5398;4;129;Não informado;Maior;61;59;46;56;0;13;5
+604;No Lie;Sean Paul, Dua Lipa;2;2016-11-18;2016;Novembro;956865266;7370;0;102;Sol;Maior;74;45;89;5;0;26;13
+605;OUT OUT (feat. Charli XCX & Saweetie);Charli XCX, Jax Jones, Joel Corry, Saweetie;4;2021-08-13;2021;Agosto;427486004;6890;0;124;Sol sustenido;Menor;79;79;84;2;0;5;5
+606;Pope Is a Rockstar;SALES;1;2016-04-20;2016;Abril;156658366;1966;0;90;Mi;Menor;73;31;45;85;24;11;3
+607;2055;Sleepy hallow;1;2021-04-14;2021;Abril;624515457;2226;0;161;Fá sustenido;Menor;78;65;52;46;0;12;31
+608;Bored;Billie Eilish;1;2017-03-30;2017;Março;777765388;4204;0;120;Sol;Maior;60;11;33;90;0;8;5
+609;Happier Than Ever - Edit;Billie Eilish;1;2021-07-28;2021;Julho;412795151;1959;0;81;Não informado;Maior;45;12;57;7;0;23;3
+610;Astronaut In The Ocean;Masked Wolf;1;2019-01-01;2019;Janeiro;1138474110;7191;0;150;Mi;Menor;78;47;70;18;0;15;9
+611;Ley Seca;Anuel Aa, Jhay Cortez;2;2021-09-02;2021;Setembro;355219175;2012;0;105;Sol sustenido;Maior;76;58;84;10;0;13;10
+612;Every Summertime;NIKI;1;2021-08-10;2021;Agosto;290228626;1211;2;79;Fá sustenido;Maior;63;76;67;38;0;6;4
+613;Talking To The Moon;Bruno Mars;1;2010-10-04;2010;Outubro;1062956628;7109;2;146;Dó sustenido;Menor;52;7;61;51;0;11;3
+614;you broke me first;Tate McRae;1;2020-04-17;2020;Abril;1180094974;6638;0;124;Mi;Maior;64;8;37;79;0;9;5
+615;The Nights;Avicii;1;2014-01-01;2014;Janeiro;1456081449;17354;8;126;Fá sustenido;Maior;53;66;85;2;0;24;4
+616;Take My Breath;The Weeknd;1;2021-08-06;2021;Agosto;432702334;6392;0;121;Sol sustenido;Maior;75;53;74;2;0;11;5
+617;Way 2 Sexy (with Future & Young Thug);Drake, Future, Young Thug;3;2021-09-03;2021;Setembro;489945871;5481;0;136;Si;Menor;80;33;60;0;0;32;14
+618;C�;Rauw Alejandro;1;2021-06-25;2021;Junho;465959382;2636;3;102;Lá;Menor;77;26;63;58;0;11;5
+619;Enemy - from the series Arcane League of Legends;Imagine Dragons, League of Legends, Arcane;3;2021-10-27;2021;Outubro;1223481149;824;0;77;Sol;Maior;73;54;74;23;0;41;23
+620;Dance Monkey;Tones and I;1;2019-05-10;2019;Maio;2864791672;24529;0;98;Fá sustenido;Menor;82;54;59;69;0;18;10
+621;Lucid Dreams;Juice WRLD;1;2017-06-15;2017;Junho;2288695111;14749;0;84;Si;Menor;44;22;48;38;0;33;24
+622;Qu� M�;J Balvin, Maria Becerra;2;2021-01-28;2021;Janeiro;720825549;8087;0;102;Sol sustenido;Maior;89;77;82;3;0;17;11
+623;All of Me;John Legend;1;2013-08-01;2013;Agosto;2086124197;27221;0;120;Sol sustenido;Maior;42;33;26;92;0;13;3
+624;Smells Like Teen Spirit - Remastered 2021;Nirvana;1;1991-09-10;1991;Setembro;1690192927;49991;9;117;Dó sustenido;Maior;52;73;91;0;0;11;7
+625;Arcade;Duncan Laurence;1;2019-03-07;2019;Março;991336132;6646;0;72;Lá;Menor;45;27;33;82;0;14;4
+626;Fair Trade (with Travis Scott);Drake, Travis Scott;2;2021-09-03;2021;Setembro;593917618;5403;6;168;Dó sustenido;Maior;67;29;47;5;0;22;26
+627;Bar;Tini, L-Gante;2;2021-11-11;2021;Novembro;200972675;755;4;94;Dó sustenido;Maior;52;68;69;13;0;33;8
+628;The Rumbling (TV Size);SiM;1;2022-01-10;2022;Janeiro;71014967;254;0;145;Sol sustenido;Maior;41;65;88;0;0;26;5
+629;family ties (with Kendrick Lamar);Kendrick Lamar, Baby Keem;2;2021-08-27;2021;Agosto;560222750;6308;5;134;Dó sustenido;Maior;71;14;61;1;0;23;33
+630;Mr. Brightside;The Killers;1;2003-09-23;2003;Setembro;1806617704;51979;15;148;Dó sustenido;Maior;35;24;93;0;0;10;8
+631;Blessed-Cursed;ENHYPEN;1;2022-01-10;2022;Janeiro;77337771;246;0;127;Mi;Menor;60;40;89;9;0;60;6
+632;AM Remix;J Balvin, Nio Garcia, Bad Bunny;3;2021-06-24;2021;Junho;528544703;6556;0;172;Fá sustenido;Menor;74;79;66;11;0;8;16
+633;Streets;Doja Cat;1;2019-11-07;2019;Novembro;865640097;5728;0;90;Si;Maior;75;19;46;21;4;34;8
+634;Shallow;Lady Gaga, Bradley Cooper;2;2018-09-27;2018;Setembro;2159346687;16636;12;96;Sol;Maior;57;30;40;38;0;26;3
+635;Polaroid Love;ENHYPEN;1;2022-01-10;2022;Janeiro;211372494;461;0;138;Sol;Menor;74;65;67;46;0;36;4
+636;Leave Before You Love Me (with Jonas Brothers);Marshmello, Jonas Brothers;2;2021-04-28;2021;Abril;651732901;4893;4;120;Sol;Maior;72;67;72;0;0;13;4
+637;Permission to Dance;BTS;1;2021-07-09;2021;Julho;608334048;1801;2;125;Lá;Maior;70;65;74;1;0;34;4
+638;Friday (feat. Mufasa & Hypeman) - Dopamine Re-Edit;Riton, Nightcrawlers, Mufasa & Hypeman, Dopamine;4;2021-01-15;2021;Janeiro;863756573;12043;0;123;Ré;Maior;82;80;86;1;0;30;13
+639;RAPSTAR;Polo G;1;2021-04-09;2021;Abril;797402345;4731;0;81;Fá sustenido;Maior;79;44;54;41;0;13;24
+640;'Till I Collapse;Eminem, Nate Dogg;2;2002-05-26;2002;Maio;1695712020;22923;0;171;Dó sustenido;Maior;55;10;85;7;0;8;20
+641;Memories;Maroon 5;1;2019-09-20;2019;Setembro;1759567999;9974;2;91;Si;Maior;77;60;32;84;0;8;5
+642;Se Le Ve;Arcangel, De La Ghetto, Justin Quiles, Lenny Tav�rez, Sech, Dalex, Dimelo Flow, Rich Music;8;2021-08-12;2021;Agosto;223319934;1560;0;84;Sol;Menor;56;61;76;10;0;14;11
+643;25k jacket (feat. Lil Baby);Gunna, Lil Baby;2;2022-01-07;2022;Janeiro;54937991;620;0;115;Fá;Menor;90;74;54;16;0;13;28
+644;When I�m Gone (with Katy;Katy Perry, Alesso;2;2021-12-29;2021;Dezembro;226897599;3270;0;125;Não informado;Maior;69;70;89;4;0;49;3
+645;Esque�a-Me Se For C;Mar�lia Mendon�a, Maiara &;2;2021-10-14;2021;Outubro;258316038;580;0;122;Fá sustenido;Menor;80;62;69;28;0;13;7
+646;Mi�n;Tini, Maria Becerra;2;2021-04-29;2021;Abril;596152090;3406;16;92;Ré;Maior;85;92;54;16;0;29;7
+647;S�;Anuel Aa, Myke Towers, Jhay Cortez;3;2021-11-18;2021;Novembro;177129919;903;0;90;Fá sustenido;Menor;63;75;75;17;0;11;8
+648;MAMIII;Karol G, Becky G;2;2022-02-10;2022;Fevereiro;716591492;6809;28;94;Mi;Menor;84;90;70;9;0;14;8
+649;Still D.R.E.;Dr. Dre, Snoop Dogg;2;1999-01-01;1999;Janeiro;1210599487;33966;0;93;Si;Maior;81;53;78;18;0;6;24
+650;Stay Alive (Prod. SUGA of BTS);Jung Kook;1;2022-02-11;2022;Fevereiro;246376690;590;5;130;Ré;Menor;51;50;76;30;0;10;7
+651;Boyfriend;Dove Cameron;1;2022-02-11;2022;Fevereiro;496311364;3766;0;180;Sol;Menor;35;23;61;23;0;19;6
+652;The Joker And The Queen (feat. Taylor Swift);Ed Sheeran, Taylor Swift;2;2022-02-11;2022;Fevereiro;146789379;1430;0;134;Não informado;Maior;53;31;31;92;0;28;3
+653;The Next Episode;Dr. Dre, Snoop Dogg;2;1999-01-01;1999;Janeiro;843309044;31762;0;95;Ré sustenido;Menor;92;31;89;3;0;8;25
+654;Light Switch;Charlie Puth;1;2022-01-19;2022;Janeiro;500340342;4049;0;184;Fá sustenido;Maior;69;91;63;11;0;9;31
+655;City of Gods;Kanye West, Alicia Keys, Fivio Foreign;3;2022-02-11;2022;Fevereiro;107255472;2096;0;147;Sol sustenido;Menor;47;50;80;10;0;32;38
+656;Brividi;Mahmood, Blanco;2;2022-02-02;2022;Fevereiro;135079152;1175;0;123;Sol;Maior;52;44;60;40;0;26;3
+657;Lost;Frank Ocean;1;2012-01-01;2012;Janeiro;822239726;29499;11;123;Lá sustenido;Menor;91;49;61;3;0;17;22
+658;In Da Club;50 Cent;1;2002-01-01;2002;Janeiro;1202722675;30427;7;90;Fá sustenido;Menor;90;79;71;26;0;7;37
+659;she's all i wanna be;Tate McRae;1;2022-02-04;2022;Fevereiro;343197054;2711;0;160;Ré;Menor;61;65;64;1;0;12;4
+660;Ginseng Strip 2002;Yung Lean;1;2013-08-16;2013;Agosto;240769997;4310;0;115;Dó sustenido;Maior;60;37;71;8;0;48;4
+661;All For Us - from the HBO Original Series Euphoria;Labrinth, Zendaya;2;2019-08-04;2019;Agosto;426204830;5342;0;141;Ré sustenido;Maior;37;17;67;2;0;34;9
+662;Notion;The Rare Occasions;1;2016-08-05;2016;Agosto;421135627;2393;0;160;Lá;Maior;31;30;88;7;0;8;8
+663;Formula;Labrinth;1;2019-10-04;2019;Outubro;554875730;3444;7;145;Si;Maior;57;23;66;4;6;15;4
+664;Mount Everest;Labrinth;1;2019-06-21;2019;Junho;467727006;5443;0;89;Não informado;Menor;46;43;43;23;8;8;22
+665;Excuses;Intense, AP Dhillon, Gurinder Gill;3;2020-07-24;2020;Julho;327498031;272;4;95;Fá;Menor;84;49;72;8;0;15;8
+666;Cigarettes;Juice WRLD;1;2021-12-10;2021;Dezembro;185408548;975;0;160;Ré;Maior;60;47;62;3;0;38;4
+667;Cay� La Noche (feat. Cruz Cafun�, Abhir Hathi, Bejo, EL IMA);Quevedo, La Pantera, Juseph, Cruz Cafun�, B�jo, Abhir Hathi;7;2022-01-14;2022;Janeiro;245400167;1034;1;174;Fá;Menor;67;74;75;44;0;7;30
+668;California Love - Original Version (Explicit);Dr. Dre, 2Pac, Roger;3;1995-12-28;1995;Dezembro;579395142;18773;0;92;Sol;Maior;77;76;84;3;0;38;4
+669;Forgot About Dre;Eminem, Dr. Dre;2;1999-01-01;1999;Janeiro;675039469;19067;0;134;Sol sustenido;Maior;93;61;74;9;0;17;8
+670;Down Under (feat. Colin Hay);Luude, Colin Hay;2;2021-11-19;2021;Novembro;252871192;3541;2;172;Si;Menor;31;4;86;1;0;28;17
+671;Mujeriego;Ryan Castro;1;2021-12-17;2021;Dezembro;231996128;1492;0;80;Lá;Maior;76;92;62;6;0;8;13
+672;HUMBLE.;Kendrick Lamar;1;2017-03-30;2017;Março;1929770265;33206;1;150;Dó sustenido;Menor;91;42;60;0;0;9;12
+673;Stan;Eminem, Dido;2;1999-11-21;1999;Novembro;918915401;17115;0;80;Fá sustenido;Menor;78;53;74;4;0;45;21
+674;Contection;GODZZ__-, Zakaria;2;2020-01-16;2020;Janeiro;1180896317;6955;0;166;Lá sustenido;Menor;81;83;75;14;0;29;34
+675;Swim;Chase Atlantic;1;2017-10-04;2017;Outubro;498960285;2742;0;120;Sol sustenido;Maior;67;8;54;27;0;8;4
+676;A Tu Merced;Bad Bunny;1;2020-02-29;2020;Fevereiro;685071800;4214;11;92;Não informado;Maior;86;89;79;17;0;11;6
+677;Numb Little Bug;Em Beihold;1;2022-01-28;2022;Janeiro;258714692;2026;0;85;Sol sustenido;Menor;74;61;52;30;0;26;9
+678;212;Mainstreet, Chefin;2;2022-01-15;2022;Janeiro;143139338;352;0;154;Ré;Menor;79;86;52;66;0;9;7
+679;Problem�;Alvaro Diaz, Rauw Alejandro;2;2021-10-22;2021;Outubro;209768491;1517;0;92;Ré;Menor;73;37;74;28;0;14;6
+680;Bussin;Nicki Minaj, Lil Baby;2;2022-02-11;2022;Fevereiro;64714573;847;0;140;Si;Maior;89;75;70;6;0;13;5
+681;Worst Day;Future;1;2022-02-11;2022;Fevereiro;50746620;910;0;89;Dó sustenido;Maior;65;60;60;11;0;10;40
+682;Malvada;Z� Fe;1;2022-01-28;2022;Janeiro;154119539;601;0;135;Fá;Menor;89;89;86;16;0;8;5
+683;Hrs and Hrs;Muni Long;1;2021-11-19;2021;Novembro;181328253;1800;0;140;Sol sustenido;Menor;51;66;53;60;0;11;18
+684;Alien Blues;Vundabar;1;2015-07-24;2015;Julho;370068639;1930;0;82;Ré sustenido;Maior;47;44;76;8;91;9;3
+685;Thinking Out Loud;Ed Sheeran;1;2014-01-01;2014;Janeiro;2280566092;33032;0;79;Ré;Maior;78;58;45;47;0;18;3
+686;Still Don't Know My Name;Labrinth;1;2019-10-04;2019;Outubro;563902868;6332;0;88;Fá;Maior;31;31;63;47;27;21;12
+687;Christmas Tree;V;1;2021-12-24;2021;Dezembro;317622165;509;9;139;Fá;Maior;44;18;38;70;0;12;4
+688;Mal Feito - Ao Vivo;Mar�lia Mendon�a, Hugo & G;2;2022-01-14;2022;Janeiro;291709698;971;2;124;Não informado;Menor;73;68;83;55;0;90;7
+689;When I R.I.P.;Labrinth;1;2019-10-04;2019;Outubro;203680270;2578;0;80;Sol sustenido;Menor;39;45;55;73;0;9;21
+690;Do We Have A Problem?;Nicki Minaj, Lil Baby;2;2022-02-04;2022;Fevereiro;81350745;1064;0;120;Dó sustenido;Menor;84;54;51;47;0;12;40
+691;Forever;Labrinth;1;2019-10-04;2019;Outubro;282883169;3618;0;80;Mi;Menor;56;19;46;92;72;11;3
+692;Gospel (with Eminem);Eminem, Dr. Dre;2;2022-02-04;2022;Fevereiro;64787943;1040;0;117;Dó sustenido;Maior;92;62;86;11;0;24;24
+693;Se�o;Shawn Mendes, Camila Cabello;2;2019-06-19;2019;Junho;2484812918;15010;2;117;Lá;Menor;76;77;52;4;0;8;3
+694;NEW MAGIC WAND;Tyler, The Creator;2;2019-05-16;2019;Maio;461437791;4708;0;140;Fá;Menor;62;46;73;10;0;67;11
+695;Adore You;Harry Styles;1;2019-12-06;2019;Dezembro;1439191367;13454;1;99;Sol sustenido;Maior;68;57;77;2;0;10;5
+696;La Santa;Daddy Yankee, Bad Bunny;2;2020-02-29;2020;Fevereiro;759208783;4890;20;93;Dó sustenido;Maior;74;59;87;3;0;8;5
+697;Something In The Way - Remastered 2021;Nirvana;1;1991-09-24;1991;Setembro;368646862;9514;0;106;Sol sustenido;Maior;44;8;20;74;42;11;3
+698;Sweetest Pie;Dua Lipa, Megan Thee Stallion;2;2022-03-11;2022;Março;299634472;3501;0;124;Sol;Maior;81;68;63;17;0;10;22
+699;Bam Bam (feat. Ed Sheeran);Camila Cabello, Ed Sheeran;2;2022-03-04;2022;Março;756907987;6111;4;95;Sol sustenido;Maior;76;96;70;18;0;33;4
+700;Una Noche en Medell�;Cris Mj;1;2022-01-21;2022;Janeiro;682475162;5415;32;96;Lá sustenido;Menor;87;82;53;10;0;5;8
+701;Envolver;Anitta;1;2021-11-11;2021;Novembro;546191065;4673;2;92;Mi;Menor;81;40;73;15;0;9;8
+702;Starlight;Dave;1;2022-03-03;2022;Março;229473310;1856;3;124;Sol;Maior;95;36;37;35;0;10;28
+703;Hati-Hati di Jalan;Tulus;1;2022-03-03;2022;Março;202677468;200;2;72;Fá sustenido;Maior;64;76;44;70;9;12;4
+704;"I'm Tired - From ""Euphoria"" An Original HBO Series";Labrinth;1;2022-02-04;2022;Fevereiro;121913181;1888;0;71;Não informado;Menor;28;26;20;19;0;30;3
+705;DAN�A;Mc Pedrinho, Pedro Sampaio;2;2022-02-01;2022;Fevereiro;208166039;911;2;135;Lá;Menor;78;55;57;4;0;10;8
+706;Yo Voy (feat. Daddy Yankee);Zion & Lennox;1;2004-05-04;2004;Maio;527033089;2954;2;95;Lá sustenido;Maior;81;56;70;4;0;5;24
+707;Residente: Bzrp Music Sessions, Vol. 49;Residente, Bizarrap;2;2022-03-03;2022;Março;94616487;461;0;71;Dó sustenido;Menor;59;70;74;56;0;11;40
+708;Jordan;Ryan Castro;1;2021-04-30;2021;Abril;394030335;2844;2;180;Lá sustenido;Menor;80;71;68;6;0;10;37
+709;Nail Tech;Jack Harlow;1;2022-02-18;2022;Fevereiro;193443895;2939;0;150;Mi;Menor;65;11;58;0;0;12;9
+710;Chale;Eden Mu�;1;2022-02-18;2022;Fevereiro;299648208;695;11;189;Sol sustenido;Maior;55;86;44;40;0;7;4
+711;DARARI;Treasure;1;2022-02-15;2022;Fevereiro;182978249;328;0;85;Não informado;Maior;72;55;64;49;0;7;4
+712;Ya No Somos Ni Seremos;Christian Nodal;1;2022-02-18;2022;Fevereiro;319757142;866;16;140;Sol;Maior;59;73;45;44;0;34;3
+713;Thinking with My Dick;Kevin Gates, Juicy J;2;2013-07-16;2013;Julho;109091573;1550;0;81;Não informado;Maior;77;68;70;6;0;17;20
+714;Freaky Deaky;Tyga, Doja Cat;2;2022-02-25;2022;Fevereiro;153240879;1729;0;104;Ré;Menor;80;24;65;2;0;9;4
+715;this is what falling in love feels like;JVKE;1;2021-09-03;2021;Setembro;346127840;2005;0;129;Si;Maior;42;33;44;62;0;8;6
+716;La Zona;Bad Bunny;1;2020-02-29;2020;Fevereiro;312622938;1188;0;94;Dó sustenido;Menor;76;81;80;20;0;25;4
+717;Bohemian Rhapsody - Remastered 2011;Queen;1;1975-10-31;1975;Outubro;2197010679;40112;3;71;Não informado;Menor;41;23;40;27;0;30;5
+718;Hope;XXXTENTACION;1;2018-03-16;2018;Março;1200808494;3659;0;146;Lá;Menor;59;23;46;66;0;15;6
+719;Levitating;Dua Lipa;1;2020-03-27;2020;Março;797196073;9833;0;103;Fá sustenido;Menor;69;90;88;5;0;29;8
+720;Wake Me Up - Radio Edit;Avicii;1;2013-01-01;2013;Janeiro;1970673297;50887;34;124;Ré;Maior;53;66;78;0;0;16;5
+721;jealousy, jealousy;Olivia Rodrigo;1;2021-05-21;2021;Maio;665765558;3257;0;164;Lá sustenido;Menor;70;71;58;24;0;7;13
+722;Mon�y so;YEAT;1;2021-09-10;2021;Setembro;263779030;1473;0;138;Ré;Maior;69;35;57;12;0;10;9
+723;Demasiadas Mujeres;C. Tangana;1;2020-10-08;2020;Outubro;339473453;2226;0;126;Lá;Menor;67;37;46;13;0;10;39
+724;Something Just Like This;The Chainsmokers, Coldplay;2;2017-02-22;2017;Fevereiro;2204080728;23375;21;103;Si;Menor;61;47;65;3;0;17;4
+725;Closer;The Chainsmokers, Halsey;2;2016-05-31;2016;Maio;2591224264;28032;0;95;Sol sustenido;Maior;75;64;52;41;0;11;3
+726;O.O;NMIXX;1;2022-02-22;2022;Fevereiro;135444283;290;0;200;Si;Menor;39;28;77;4;0;6;29
+727;Somebody That I Used To Know;Gotye, Kimbra;2;2011-01-01;2011;Janeiro;1457139296;42798;0;129;Não informado;Maior;86;75;52;54;0;10;4
+728;Tom's Diner;AnnenMayKantereit, Giant Rooks;2;2019-06-28;2019;Junho;236872197;2605;0;98;Fá sustenido;Menor;68;33;43;38;0;36;14
+729;First Class;Jack Harlow;1;2022-04-08;2022;Abril;694525298;8737;0;107;Sol sustenido;Maior;91;32;56;3;0;11;10
+730;Plan A;Paulo Londra;1;2022-03-23;2022;Março;240661097;1105;0;174;Não informado;Maior;58;56;83;5;0;7;4
+731;Fuera del mercado;Danny Ocean;1;2022-02-17;2022;Fevereiro;421365166;2499;21;92;Sol sustenido;Maior;45;27;67;32;0;13;14
+732;X �LTIMA;Daddy Yankee, Bad Bunny;2;2022-03-25;2022;Março;349746291;2697;1;90;Sol;Maior;81;59;83;9;0;11;5
+733;When You're Gone;Shawn Mendes;1;2022-03-31;2022;Março;255120451;2092;0;147;Fá;Maior;60;58;69;2;0;58;4
+734;In My Head;Lil Tjay;1;2022-04-01;2022;Abril;190981339;1185;0;143;Dó sustenido;Maior;68;41;55;16;0;10;12
+735;Wait a Minute!;Willow;1;2015-01-11;2015;Janeiro;924193303;11985;0;101;Ré sustenido;Menor;76;63;71;3;0;10;3
+736;LOVE DIVE;IVE;1;2022-04-05;2022;Abril;305771063;753;8;118;Dó sustenido;Menor;70;54;71;0;0;33;4
+737;Pantysito;Feid, Alejo, Robi;3;2022-03-18;2022;Março;273005485;2995;0;98;Sol;Menor;83;63;74;14;0;16;6
+738;Chance;Paulo Londra;1;2022-04-06;2022;Abril;89566512;225;0;138;Dó sustenido;Menor;72;22;46;24;0;9;6
+739;Cool for the Summer;Demi Lovato;1;2015-01-01;2015;Janeiro;677389855;9243;0;114;Fá;Menor;59;30;62;1;0;8;4
+740;psychofreak (feat. WILLOW);Camila Cabello, Willow;2;2022-04-07;2022;Abril;75476209;918;0;180;Sol;Menor;63;45;64;34;0;9;8
+741;Angel Baby;Troye Sivan;1;2021-09-09;2021;Setembro;408843328;1959;9;145;Si;Maior;56;41;57;1;0;13;3
+742;Vampiro;Matu�, Wiu,;3;2022-01-30;2022;Janeiro;187772591;540;4;115;Sol sustenido;Menor;78;63;64;1;0;7;4
+743;Si Quieren Frontear;De La Ghetto, Duki, Quevedo;3;2022-03-31;2022;Março;178512385;859;0;82;Lá sustenido;Maior;79;48;84;13;0;21;23
+744;Right On;Lil Baby;1;2022-04-08;2022;Abril;101780047;1116;0;166;Ré;Maior;70;22;61;2;0;10;34
+745;Me Arrepent�;Ak4:20, Cris Mj, Pailita;3;2022-03-30;2022;Março;118381354;273;2;92;Não informado;Maior;86;91;79;29;0;60;16
+746;That's Hilarious;Charlie Puth;1;2022-04-08;2022;Abril;146363130;686;2;108;Fá sustenido;Maior;71;55;44;74;0;11;6
+747;Soy El Unico;Yahritza Y Su Esencia;1;2022-03-25;2022;Março;126443991;226;0;84;Mi;Menor;71;63;45;45;0;11;3
+748;RUMBAT�;Daddy Yankee;1;2022-03-25;2022;Março;157990698;1264;0;95;Ré sustenido;Menor;69;90;91;6;0;35;4
+749;sentaDONA (Remix) s2;Lu�sa Sonza, MC Frog, Dj Gabriel do Borel, Davi K;4;2022-03-17;2022;Março;176290831;870;0;135;Ré sustenido;Menor;93;77;45;25;0;13;27
+750;Falling;Harry Styles;1;2019-12-13;2019;Dezembro;1023187129;7556;0;110;Mi;Maior;57;6;27;84;0;9;3
+751;Sigue;Ed Sheeran, J Balvin;2;1996-11-24;1996;Novembro;106933107;1370;0;88;Sol;Maior;89;59;64;5;0;19;7
+752;Fim de Semana no Rio;teto;1;2022-03-30;2022;Março;139193812;315;2;119;Dó sustenido;Menor;87;28;50;12;0;10;10
+753;MANIAC;Stray Kids;1;2022-03-18;2022;Março;212234990;651;0;120;Dó sustenido;Maior;58;71;80;15;0;7;41
+754;There's Nothing Holdin' Me Back;Shawn Mendes;1;2016-09-23;2016;Setembro;1714490998;12382;0;122;Ré;Maior;86;97;80;36;0;9;6
+755;IDGAF (with blackbear);Blackbear, BoyWithUke;2;2022-03-18;2022;Março;197643795;625;0;98;Fá;Maior;78;83;75;41;0;27;8
+756;Golden;Harry Styles;1;2019-12-13;2019;Dezembro;807015863;8429;1;140;Mi;Menor;45;25;84;21;0;13;6
+757;Get Lucky - Radio Edit;Pharrell Williams, Nile Rodgers, Daft Punk;3;2013-01-01;2013;Janeiro;933815613;52898;0;116;Fá sustenido;Menor;79;87;81;4;0;10;4
+758;Ain't Shit;Doja Cat;1;2021-06-25;2021;Junho;499710590;3436;0;124;Ré sustenido;Maior;86;62;49;51;0;35;21
+759;"Nobody Like U - From ""Turning Red""";Jordan Fisher, Josh Levi, Finneas O'Connell, 4*TOWN (From Disney and Pixar�s Turning Red), Topher Ngo, Grayson Vill;6;2022-02-25;2022;Fevereiro;120847157;918;0;105;Lá;Menor;91;73;72;13;0;9;15
+760;Still Life;BIGBANG;1;2022-04-05;2022;Abril;53909146;181;0;118;Sol sustenido;Maior;68;24;58;44;0;6;3
+761;Photograph;Ed Sheeran;1;2014-06-20;2014;Junho;2236667932;18778;3;108;Mi;Maior;61;20;38;61;0;10;5
+762;Love Yourself;Justin Bieber;1;2015-11-09;2015;Novembro;2123309722;22730;5;100;Mi;Maior;61;53;38;84;0;28;44
+763;N95;Kendrick Lamar;1;2022-05-13;2022;Maio;301242089;5542;0;140;Ré sustenido;Menor;81;39;66;38;0;12;14
+764;Die Hard;Kendrick Lamar, Blxst, Amanda Reifer;3;2022-05-13;2022;Maio;237351106;4627;0;101;Dó sustenido;Menor;78;40;74;36;0;17;27
+765;Despu�s de la P;Bad Bunny;1;2022-05-06;2022;Maio;461558540;2229;0;78;Fá;Maior;56;61;90;36;0;18;31
+766;Un Ratito;Bad Bunny;1;2022-05-06;2022;Maio;417230415;1112;6;93;Não informado;Menor;79;22;55;31;0;12;5
+767;United In Grief;Kendrick Lamar;1;2022-05-13;2022;Maio;156898322;2575;0;87;Sol sustenido;Maior;52;32;83;24;0;17;43
+768;Father Time (feat. Sampha);Kendrick Lamar, Sampha;2;2022-05-13;2022;Maio;127309180;3107;0;153;Lá sustenido;Menor;55;50;78;19;0;11;35
+769;Yo No Soy Celoso;Bad Bunny;1;2022-05-06;2022;Maio;313113297;1179;0;142;Não informado;Maior;87;93;59;28;0;17;5
+770;Rich Spirit;Kendrick Lamar;1;2022-05-13;2022;Maio;173702135;3486;0;96;Lá sustenido;Menor;85;41;43;39;0;12;21
+771;Cooped Up (with Roddy Ricch);Post Malone, Roddy Ricch;2;2022-05-12;2022;Maio;271666301;2942;0;125;Não informado;Maior;50;39;78;4;0;11;33
+772;Me Fui de Vacaciones;Bad Bunny;1;2022-05-06;2022;Maio;305650299;1443;0;85;Lá sustenido;Maior;71;43;65;23;0;9;5
+773;Silent Hill;Kendrick Lamar, Kodak Black;2;2022-05-13;2022;Maio;123216717;3028;0;140;Dó sustenido;Menor;92;78;57;46;0;14;9
+774;La Corriente;Tony Dize, Bad Bunny;2;2022-05-06;2022;Maio;479655659;1796;8;196;Si;Menor;66;58;79;23;0;22;20
+775;Count Me Out;Kendrick Lamar;1;2022-05-13;2022;Maio;126191104;2729;0;134;Sol;Maior;78;51;43;69;0;14;9
+776;Andrea;Buscabulla, Bad Bunny;2;2022-05-06;2022;Maio;344055883;1195;0;103;Dó sustenido;Menor;80;45;62;76;0;10;38
+777;Dos Mil 16;Bad Bunny;1;2022-05-06;2022;Maio;338422004;892;3;130;Dó sustenido;Maior;82;50;67;12;0;13;5
+778;We Cry Together;Kendrick Lamar, Taylour Paige;2;2022-05-13;2022;Maio;68895644;1635;0;108;Si;Maior;65;52;69;31;0;8;36
+779;Savior;Kendrick Lamar, Sam Dew, Baby Keem;3;2022-05-13;2022;Maio;86176890;2291;0;123;Sol sustenido;Maior;61;66;71;53;0;32;46
+780;Un Coco;Bad Bunny;1;2022-05-06;2022;Maio;403231558;1029;28;152;Si;Maior;84;74;69;21;0;18;6
+781;Otro Atardecer;Bad Bunny, The Mar�;2;2022-05-06;2022;Maio;319546754;1681;7;108;Ré;Maior;78;55;60;59;0;7;4
+782;Worldwide Steppers;Kendrick Lamar;1;2022-05-13;2022;Maio;61739839;1480;0;72;Lá sustenido;Menor;56;56;47;76;0;8;36
+783;Aguacero;Bad Bunny;1;2022-05-06;2022;Maio;283359161;829;0;121;Fá sustenido;Menor;86;67;65;42;0;35;7
+784;Purple Hearts;Kendrick Lamar, Ghostface Killah, Summer Walker;3;2022-05-13;2022;Maio;76831876;2308;0;138;Ré sustenido;Menor;57;71;82;19;0;15;29
+785;Un Verano Sin Ti;Bad Bunny;1;2022-05-06;2022;Maio;283332261;1004;1;188;Fá;Menor;50;41;50;69;0;12;6
+786;ULTRA SOLO;Polima WestCoast, Pailita;2;2022-02-14;2022;Fevereiro;307752576;1367;0;110;Dó sustenido;Maior;80;26;85;23;0;11;21
+787;Ens�ame;Bad Bunny;1;2022-05-06;2022;Maio;279737940;1112;3;105;Sol sustenido;Maior;81;77;79;19;0;47;8
+788;El Apag�;Bad Bunny;1;2022-05-06;2022;Maio;212351890;1209;0;118;Sol sustenido;Maior;63;60;70;5;0;9;31
+789;Callaita;Bad Bunny, Tainy;2;2019-05-31;2019;Maio;1304313953;9539;15;176;Ré;Maior;61;24;62;60;0;24;31
+790;Dua Lipa;Jack Harlow;1;2022-05-06;2022;Maio;150500965;1992;0;158;Si;Maior;83;41;65;0;10;11;8
+791;Agosto;Bad Bunny;1;2022-05-06;2022;Maio;246127838;897;0;115;Dó sustenido;Menor;85;72;58;9;0;49;12
+792;House Of Memories;Panic! At The Disco;1;2016-01-15;2016;Janeiro;582863434;2948;0;110;Si;Menor;51;48;82;0;0;5;3
+793;Mr. Morale;Kendrick Lamar, Tanna Leone;2;2022-05-13;2022;Maio;58687425;1860;0;174;Lá;Maior;73;26;54;30;0;34;32
+794;That That (prod. & feat. SUGA of BTS);PSY, Suga;2;2022-04-29;2022;Abril;212109195;802;0;130;Mi;Maior;91;91;96;3;0;3;9
+795;In The Stars;Benson Boone;1;2022-04-29;2022;Abril;382199619;2224;8;78;Lá sustenido;Maior;36;30;54;34;0;14;5
+796;Rich - Interlude;Kendrick Lamar;1;2022-05-13;2022;Maio;41210087;1103;0;104;Sol;Maior;44;74;42;88;0;9;9
+797;SUPERMODEL;M�ne;1;2022-05-13;2022;Maio;231657891;2265;0;121;Sol;Maior;64;80;88;0;0;12;6
+798;Stefania (Kalush Orchestra);KALUSH;1;2022-03-10;2022;Março;53729194;555;0;105;Ré;Maior;83;32;82;14;0;12;4
+799;Thousand Miles;The Kid Laroi;1;2022-04-22;2022;Abril;244741137;2050;0;81;Sol;Maior;38;20;66;9;0;9;8
+800;Crown;Kendrick Lamar;1;2022-05-13;2022;Maio;42485571;1493;0;170;Dó sustenido;Menor;37;14;24;80;0;11;4
+801;Auntie Diaries;Kendrick Lamar;1;2022-05-13;2022;Maio;37778188;1545;0;78;Sol;Maior;43;60;38;76;1;48;38
+802;PUFFIN ON ZOOTIEZ;Future;1;2022-04-29;2022;Abril;254218729;2350;0;125;Sol sustenido;Maior;88;28;66;6;0;13;31
+803;Mirror;Kendrick Lamar;1;2022-05-13;2022;Maio;53603447;1929;0;92;Mi;Menor;66;29;65;23;0;8;7
+804;Beautiful Girl;Luciano;1;2022-04-22;2022;Abril;160035717;710;4;140;Si;Menor;84;61;42;31;0;9;9
+805;Paulo Londra: Bzrp Music Sessions, Vol. 23;Bizarrap, Paulo Londra;2;2022-04-25;2022;Abril;164163229;928;0;96;Não informado;Maior;61;32;90;25;0;10;9
+806;Savior - Interlude;Kendrick Lamar;1;2022-05-13;2022;Maio;37091576;1194;0;118;Fá;Menor;66;83;43;84;0;19;19
+807;Pasoori;Shae Gill, Ali Sethi;2;2022-02-06;2022;Fevereiro;284249832;349;6;92;Si;Menor;71;67;60;7;0;6;4
+808;Mother I Sober (feat. Beth Gibbons of Portishead);Kendrick Lamar, Beth Gibbons;2;2022-05-13;2022;Maio;33381454;1890;0;140;Sol sustenido;Menor;49;50;37;87;0;11;35
+809;TUS L�GR;Sech, Mora;2;2022-04-01;2022;Abril;184622518;1308;2;174;Dó sustenido;Maior;68;45;71;18;0;11;25
+810;Where Did You Go?;MNEK, Jax Jones;2;2022-01-26;2022;Janeiro;300983101;4531;0;127;Lá sustenido;Maior;77;53;78;19;0;29;4
+811;I Tried to Tell Y'all;Ugly Dray, Tesla Jnr;2;2022-05-06;2022;Maio;121077868;1657;0;96;Si;Maior;71;37;52;62;0;11;36
+812;Honest (feat. Don Toliver);Justin Bieber, Don Toliver;2;2022-04-29;2022;Abril;106919680;1351;0;150;Sol sustenido;Menor;82;82;66;13;0;11;6
+813;ZOOM;Jessi;1;2022-04-13;2022;Abril;136996305;608;0;100;Fá sustenido;Maior;87;46;60;1;0;13;16
+814;SloMo;Chanel;1;2021-12-24;2021;Dezembro;65719930;1211;0;105;Dó sustenido;Menor;73;59;81;13;0;9;6
+815;FEARLESS;LE SSERAFIM;1;2022-05-02;2022;Maio;229497852;629;0;104;Sol;Maior;86;43;62;5;0;13;14
+816;10 Things I Hate About You;Leah Kate;1;2022-03-23;2022;Março;185550869;1301;0;154;Sol sustenido;Maior;54;45;79;1;0;17;5
+817;SPACE MAN;Sam Ryder;1;2022-02-22;2022;Fevereiro;54682594;1329;0;80;Si;Maior;47;33;83;18;0;10;5
+818;With you;HA SUNG WOON, Jimin;2;2022-04-24;2022;Abril;240580042;343;2;150;Ré sustenido;Maior;53;14;43;64;0;13;3
+819;Iris;The Goo Goo Dolls;1;1998-03-31;1998;Março;1284942608;13101;9;156;Si;Menor;32;49;72;0;0;9;4
+820;The Heart Part 5;Kendrick Lamar;1;2022-05-08;2022;Maio;71423324;2939;0;98;Sol sustenido;Menor;76;79;81;18;0;6;34
+821;San Lucas;Kevin Kaarl;1;2019-11-07;2019;Novembro;244891912;407;1;92;Sol;Maior;58;27;36;86;0;9;3
+822;This Love (Taylor�s Ve;Taylor Swift;1;2022-05-06;2022;Maio;132171975;1492;0;144;Mi;Maior;47;7;50;32;0;7;4
+823;Good Looking;Suki Waterhouse;1;2017-10-20;2017;Outubro;184706613;2264;0;150;Mi;Maior;37;27;56;8;0;13;3
+824;Flowers;Lauren Spencer Smith;1;2021-08-09;2021;Agosto;184826429;801;0;138;Ré sustenido;Maior;70;31;44;84;0;9;39
+825;Yet To Come;BTS;1;2022-06-10;2022;Junho;302006641;829;0;172;Dó sustenido;Maior;56;68;89;4;0;33;19
+826;Run BTS;BTS;1;2022-06-10;2022;Junho;330881149;736;0;77;Sol sustenido;Maior;72;70;82;2;0;4;17
+827;Music For a Sushi Restaurant;Harry Styles;1;2022-05-20;2022;Maio;334733572;4449;1;107;Si;Maior;72;36;72;26;6;11;4
+828;Matilda;Harry Styles;1;2022-05-20;2022;Maio;366214458;3218;3;114;Ré;Maior;51;39;29;90;0;10;4
+829;For Youth;BTS;1;2022-06-10;2022;Junho;114546317;327;0;117;Ré;Maior;63;29;51;43;0;25;4
+830;Daylight;Harry Styles;1;2022-05-20;2022;Maio;290833204;2775;0;146;Não informado;Maior;69;63;45;48;0;18;4
+831;Vegas (From the Original Motion Picture Soundtrack ELVIS);Doja Cat;1;2022-05-06;2022;Maio;448500832;4576;0;160;Sol sustenido;Menor;80;74;60;8;0;14;26
+832;Cash In Cash Out;Pharrell Williams, Tyler, The Creator, 21 Savage;4;2022-06-10;2022;Junho;136676504;2313;0;120;Sol;Maior;88;15;56;1;0;8;6
+833;Potion (with Dua Lipa & Young Thug);Calvin Harris, Dua Lipa, Young Thug;3;2022-05-27;2022;Maio;190625045;3983;0;100;Si;Menor;82;76;70;16;0;8;5
+834;Born Singer;BTS;1;2022-06-10;2022;Junho;79095270;279;0;158;Sol sustenido;Menor;60;68;84;4;0;24;11
+835;Little Freak;Harry Styles;1;2022-05-20;2022;Maio;273194684;2302;0;142;Ré sustenido;Maior;56;40;54;72;0;10;4
+836;La Llevo Al Cielo (Ft. �engo F;Nengo Flow, Anuel Aa, Chris Jedi, Chencho Corleone;4;2022-05-20;2022;Maio;333146475;3559;3;170;Lá;Menor;80;77;85;11;0;17;14
+837;True Love;Kanye West, XXXTENTACION;2;2022-05-27;2022;Maio;194902696;2129;0;84;Fá;Menor;71;39;86;2;0;51;25
+838;Satellite;Harry Styles;1;2022-05-20;2022;Maio;311482393;3291;5;139;Não informado;Maior;58;30;46;14;0;9;3
+839;Pass The Dutchie;Musical Youth;1;1982-01-01;1982;Janeiro;195918494;5328;0;151;Sol;Maior;73;88;67;20;0;32;5
+840;Villano Antillano: Bzrp Music Sessions, Vol. 51;Bizarrap, Villano Antillano;2;2022-06-08;2022;Junho;248511839;1401;0;128;Dó sustenido;Menor;82;42;75;6;0;63;6
+841;Love Of My Life;Harry Styles;1;2022-05-20;2022;Maio;233671263;1933;0;118;Sol;Maior;56;20;54;67;0;6;5
+842;Grapejuice;Harry Styles;1;2022-05-20;2022;Maio;199587884;1986;0;183;Fá;Maior;65;88;72;36;14;20;3
+843;So Good;Halsey;1;2022-06-09;2022;Junho;91781263;1057;0;83;Ré sustenido;Menor;63;29;62;4;0;18;4
+844;Belly Dancer;BYOR, Imanbek;2;2022-02-18;2022;Fevereiro;383835984;5115;13;122;Dó sustenido;Maior;85;42;80;6;0;17;14
+845;Keep Driving;Harry Styles;1;2022-05-20;2022;Maio;236060709;2094;1;165;Lá;Maior;72;90;48;32;0;18;23
+846;Cinema;Harry Styles;1;2022-05-20;2022;Maio;189236868;2171;0;106;Lá;Menor;83;90;64;35;5;9;4
+847;Die Young (feat. 347aidan);Sleepy hallow, 347aidan;2;2022-05-25;2022;Maio;160845341;896;0;77;Si;Maior;81;68;58;83;0;11;34
+848;Only Love Can Hurt Like This;Paloma Faith;1;2014-01-01;2014;Janeiro;588955257;5148;0;91;Sol sustenido;Maior;57;30;89;10;0;33;8
+849;Hold My Hand;Lady Gaga;1;2022-05-03;2022;Maio;238350348;2528;0;148;Sol;Maior;51;21;63;5;0;41;3
+850;Daydreaming;Harry Styles;1;2022-05-20;2022;Maio;187703102;1900;1;114;Mi;Menor;71;90;81;31;2;13;3
+851;Numb;Marshmello, Khalid;2;2022-06-10;2022;Junho;295307001;3879;2;120;Não informado;Menor;91;63;77;12;1;10;5
+852;Nos Comemos (feat. Ozuna);Ozuna, Tiago pzk;2;2022-06-02;2022;Junho;138334433;896;0;92;Fá sustenido;Maior;83;56;82;10;0;9;5
+853;Me and Your Mama;Childish Gambino;1;2016-11-10;2016;Novembro;445590495;8775;0;118;Fá;Maior;56;25;45;1;3;7;3
+854;Crazy What Love Can Do;David Guetta, Ella Henderson, Becky Hill;3;2022-03-18;2022;Março;286739476;5290;0;123;Mi;Menor;60;46;71;3;0;16;4
+855;SLOW DANCING IN THE DARK;Joji;1;2018-09-12;2018;Setembro;1122364376;10211;0;89;Ré sustenido;Maior;52;28;48;54;1;19;3
+856;Antes de Perderte;Duki;1;2022-06-02;2022;Junho;157136970;584;8;110;Fá;Menor;81;61;93;49;0;12;11
+857;Boyfriends;Harry Styles;1;2022-05-20;2022;Maio;137070925;1517;0;118;Não informado;Maior;42;32;20;94;0;11;4
+858;295;Sidhu Moose Wala;1;2021-05-15;2021;Maio;183273246;246;4;90;Si;Menor;68;54;76;21;0;11;20
+859;Tak Ingin Usai;Keisya Levronka;1;2022-05-13;2022;Maio;184807630;220;4;130;Não informado;Maior;49;14;40;82;0;11;3
+860;En El Radio Un Cochinero;Victor Cibrian;1;2022-05-13;2022;Maio;164856284;514;0;154;Fá sustenido;Menor;70;97;62;47;0;10;4
+861;Master of Puppets (Remastered);Metallica;1;1986-03-03;1986;Março;704171068;6080;0;105;Mi;Menor;54;59;83;0;44;20;4
+862;BREAK MY SOUL;Beyonc�;1;2022-06-21;2022;Junho;354614964;9724;0;115;Dó sustenido;Menor;70;87;88;4;0;26;8
+863;ULTRA SOLO REMIX;De La Ghetto, Feid, Polima WestCoast, Paloma Mami, Pailita;5;2022-06-16;2022;Junho;279717388;2341;0;110;Dó sustenido;Maior;91;59;82;8;0;6;8
+864;Massive;Drake;1;2022-06-17;2022;Junho;195628667;5263;0;125;Mi;Menor;51;5;68;12;2;15;6
+865;Betty (Get Money);Yung Gravy;1;2022-06-10;2022;Junho;221752937;2402;0;102;Dó sustenido;Maior;73;62;75;0;0;34;8
+866;Ojos Marrones;Lasso;1;2022-02-06;2022;Fevereiro;263280370;795;11;120;Sol sustenido;Menor;81;72;65;4;0;14;4
+867;POP!;Nayeon;1;2022-06-24;2022;Junho;213505179;571;0;97;Ré;Maior;80;36;86;4;0;3;5
+868;Layla;Sch�rze, DJ R;2;2022-03-24;2022;Março;130419412;832;3;140;Fá;Menor;44;41;92;0;0;44;7
+869;MORE;j-hope;1;2022-07-01;2022;Julho;155795783;565;0;97;Ré;Maior;78;31;72;1;0;11;4
+870;Sweet Child O' Mine;Guns N' Roses;1;1987-01-01;1987;Janeiro;1553497987;41231;1;125;Fá sustenido;Maior;45;67;90;9;11;10;5
+871;Last Last;Burna Boy;1;2022-05-12;2022;Maio;293466523;4526;12;88;Ré sustenido;Menor;80;55;56;13;0;8;9
+872;SNAP;Rosa Linn;1;2022-03-19;2022;Março;711366595;1818;0;170;Não informado;Maior;56;52;64;11;0;45;7
+873;Sticky;Drake;1;2022-06-17;2022;Junho;191448892;2814;0;137;Lá sustenido;Menor;88;8;49;9;0;9;14
+874;Hot Shit (feat. Ye & Lil Durk);Kanye West, Lil Durk, Cardi B;3;2022-07-01;2022;Julho;85924992;1601;0;157;Lá;Maior;88;52;69;0;0;8;23
+875;Ai Preto;L7nnon, DJ Biel do Furduncinho, Bianca;3;2022-06-03;2022;Junho;176103902;894;4;130;Fá sustenido;Maior;95;83;57;54;0;10;25
+876;La Loto;Anitta, Tini, Becky G;3;2022-07-06;2022;Julho;121189256;945;0;90;Dó sustenido;Maior;85;80;83;10;0;8;11
+877;die first;Nessa Barrett;1;2022-06-24;2022;Junho;131746175;767;0;183;Sol sustenido;Menor;44;44;67;7;0;12;13
+878;Afraid To Feel;LF System;1;2022-05-02;2022;Maio;244790012;5898;5;128;Dó sustenido;Maior;58;68;91;2;0;27;11
+879;Baile no Morro;Mc Vitin Da Igrejinha, MC Tairon, DJ Win;3;2022-06-10;2022;Junho;129314708;685;2;130;Ré sustenido;Menor;71;78;40;46;0;7;45
+880;c�mo dormi;Rels B;1;2022-08-04;2022;Agosto;331511413;1452;35;126;Dó sustenido;Maior;63;56;43;24;0;12;23
+881;Bad Decisions (with BTS & Snoop Dogg);Snoop Dogg, BTS, Benny Blanco;3;2022-08-05;2022;Agosto;219196651;1456;0;120;Não informado;Maior;77;94;87;2;0;23;12
+882;STAYING ALIVE (feat. Drake & Lil Baby);Drake, DJ Khaled, Lil Baby;3;2022-08-05;2022;Agosto;170732845;2107;0;130;Mi;Menor;72;18;46;7;0;28;8
+883;Caile;Luar La L;1;2020-12-18;2020;Dezembro;273914335;1494;2;122;Não informado;Maior;70;46;76;30;0;9;45
+884;Si Te La Encuentras Por Ah�;Feid;1;2022-08-05;2022;Agosto;179061440;1379;4;172;Sol sustenido;Menor;74;46;58;15;0;13;8
+885;GIVENCHY;Duki;1;2022-07-20;2022;Julho;185236961;625;4;103;Sol sustenido;Maior;61;38;62;14;0;23;40
+886;ALIEN SUPERSTAR;Beyonc�;1;2022-07-29;2022;Julho;171788484;2688;0;122;Lá sustenido;Menor;55;46;64;0;0;17;10
+887;Mary On A Cross;Ghost;1;2019-09-13;2019;Setembro;387080183;2668;2;130;Si;Maior;47;56;90;0;0;10;4
+888;Attention;NewJeans;1;2022-08-01;2022;Agosto;264717480;799;12;105;Lá sustenido;Menor;81;70;65;24;0;8;4
+889;THE SHADE;Rex Orange County;1;2022-03-11;2022;Março;244928911;1189;6;120;Fá;Maior;90;73;51;39;0;9;6
+890;"Come Back Home - From ""Purple Hearts""";Sofia Carson;1;2022-07-12;2022;Julho;97610446;367;0;145;Sol;Maior;56;43;53;24;0;12;4
+891;El Rescate;Grupo Marca Registrada, Junior H;2;2022-07-22;2022;Julho;287278853;527;4;99;Sol;Menor;79;64;59;28;0;11;14
+892;Heartless;Kanye West;1;2008-01-01;2008;Janeiro;887906111;17504;34;88;Lá sustenido;Menor;79;66;65;5;0;25;14
+893;Stay With Me (with Justin Timberlake, Halsey, & Pharrell);Calvin Harris, Halsey, Pharrell Williams, Justin Timberlake;4;2022-07-15;2022;Julho;123473120;3113;0;126;Lá;Maior;81;90;73;28;0;29;4
+894;Siempre Pendientes;Peso Pluma, Luis R Conriquez;2;2022-08-15;2022;Agosto;295152154;685;5;136;Não informado;Maior;77;71;75;33;1;13;4
+895;JGL;Luis R Conriquez, La Adictiva;2;2022-02-18;2022;Fevereiro;323455692;782;9;113;Sol sustenido;Maior;70;97;59;55;0;27;12
+896;Don't You Worry;David Guetta, Shakira, Black Eyed Peas;3;2022-06-16;2022;Junho;240918092;2442;0;132;Si;Maior;82;49;88;20;0;21;3
+897;Pipoco;Melody, Ana Castela, Dj Chris No Beat;3;2022-05-20;2022;Maio;191873381;1112;4;135;Sol sustenido;Maior;77;74;74;47;0;34;8
+898;Hold Me Closer;Elton John, Britney Spears;2;2017-11-10;2017;Novembro;284216603;4967;0;126;Não informado;Maior;67;49;77;11;0;19;11
+899;Forget Me;Lewis Capaldi;1;2022-09-09;2022;Setembro;239411309;2520;4;102;Dó sustenido;Menor;67;72;74;30;0;36;4
+900;After LIKE;IVE;1;2022-08-22;2022;Agosto;265548837;767;12;125;Não informado;Maior;68;80;92;10;0;9;12
+901;Bound 2;Kanye West;1;2013-01-01;2013;Janeiro;703301727;19806;7;149;Dó sustenido;Maior;37;28;66;14;0;9;5
+902;B.O.T.A. (Baddest Of Them All) - Edit;Interplanetary Criminal, Eliza Rose;2;2022-06-15;2022;Junho;244585109;5153;6;137;Não informado;Maior;74;71;89;24;61;15;5
+903;Talk that Talk;TWICE;1;2022-08-26;2022;Agosto;189476119;615;0;120;Ré sustenido;Menor;77;78;91;14;0;33;12
+904;BILLIE EILISH.;Armani White;1;2022-01-20;2022;Janeiro;277132266;2537;0;100;Dó sustenido;Maior;90;75;50;11;0;9;26
+905;Ferxxo 100;Feid;1;2022-06-03;2022;Junho;278920007;1647;30;164;Sol sustenido;Menor;70;58;57;25;0;15;7
+906;KU LO SA - A COLORS SHOW;Oxlade;1;2022-06-10;2022;Junho;222410722;2019;8;93;Lá sustenido;Menor;65;79;66;31;0;22;7
+907;Prohibidox;Feid;1;2022-09-13;2022;Setembro;185392587;1473;12;180;Dó sustenido;Menor;65;52;80;5;0;6;25
+908;Static;Steve Lacy;1;2022-07-15;2022;Julho;202452860;1613;0;79;Dó sustenido;Maior;34;22;31;43;63;10;7
+909;The Scientist;Coldplay;1;2002-08-05;2002;Agosto;1608164312;30992;6;146;Fá;Maior;56;21;44;73;0;11;2
+910;Sparks;Coldplay;1;2000-07-10;2000;Julho;624101957;10826;4;103;Dó sustenido;Maior;37;17;27;75;5;10;3
+911;Talk;YEAT;1;2022-09-02;2022;Setembro;148461629;920;0;140;Mi;Menor;70;26;76;8;0;54;23
+912;XQ Te Pones As�;Yandel, Feid;2;2022-09-13;2022;Setembro;47093942;308;0;92;Lá sustenido;Maior;81;48;70;13;0;15;7
+913;Selfish;PnB Rock;1;2016-06-23;2016;Junho;380319238;2468;0;102;Dó sustenido;Menor;64;4;60;11;0;19;4
+914;Sin Se�;Ovy On The Drums, Quevedo;2;2022-07-22;2022;Julho;209106362;1097;2;118;Si;Menor;82;75;85;33;1;11;4
+915;Lady Mi Amor;Feid;1;2022-09-13;2022;Setembro;53987404;330;0;93;Ré;Maior;78;75;62;6;0;15;6
+916;Poland;Lil Yachty;1;2022-06-23;2022;Junho;115331792;1584;0;150;Fá;Menor;70;26;56;14;83;11;5
+917;THE LONELIEST;M�ne;1;2022-10-07;2022;Outubro;225093344;1585;5;130;Ré;Maior;52;24;60;0;0;8;3
+918;Bye Bye;Marshmello, Juice WRLD;2;2022-10-14;2022;Outubro;84697729;766;0;83;Ré sustenido;Menor;65;24;53;6;0;51;4
+919;BABY OTAKU;Fran C, Polima WestCoast, Nickoog Clk, Pablito Pesadilla;4;2022-08-18;2022;Agosto;159240673;836;0;102;Lá;Maior;84;43;75;5;0;6;8
+920;Nxde;(G)I-DLE;1;2022-10-17;2022;Outubro;170709584;430;6;136;Mi;Menor;73;65;91;4;0;48;18
+921;Miss You;Southstar;1;1982-05-16;1982;Maio;154356956;2020;0;145;Lá;Maior;66;24;58;17;0;19;5
+922;we fell in love in october;girl in red;1;2018-11-21;2018;Novembro;723043854;6858;0;130;Sol;Maior;57;24;37;11;18;16;3
+923;2 Be Loved (Am I Ready);Lizzo;1;2022-07-14;2022;Julho;247689123;3682;6;156;Sol;Maior;72;92;77;9;0;8;11
+924;Celestial;Ed Sheeran;1;2022-09-29;2022;Setembro;176474912;1639;0;123;Ré;Maior;57;50;85;5;0;16;4
+925;Typa Girl;BLACKPINK;1;2022-09-16;2022;Setembro;235549288;452;10;132;Sol;Maior;92;53;62;7;0;63;10
+926;I Really Want to Stay at Your House;Rosa Walton, Hallie Coggins;2;2020-12-18;2020;Dezembro;140430339;668;1;125;Ré sustenido;Menor;49;13;74;0;0;9;4
+927;California Breeze;Lil Baby;1;2022-10-14;2022;Outubro;85559365;991;0;162;Fá;Menor;74;22;67;0;0;11;46
+928;Bamba (feat. Aitch & BIA);Luciano, Aitch, B�;3;2022-09-22;2022;Setembro;146223492;869;7;138;Lá sustenido;Maior;80;82;81;14;0;13;36
+929;Casei Com a Putaria;MC Ryan SP, Love Funk, Mc Paiva ZS;3;2022-07-01;2022;Julho;187701588;648;4;161;Lá sustenido;Menor;59;62;60;12;0;5;44
+930;Major Distribution;Drake, 21 Savage;2;2022-11-04;2022;Novembro;154863153;1545;0;131;Sol sustenido;Menor;91;23;55;1;0;7;32
+931;Pussy & Millions (feat. Travis Scott);Drake, Travis Scott, 21 Savage;3;2022-11-04;2022;Novembro;191333656;1930;0;122;Mi;Menor;75;45;63;6;0;35;12
+932;Vigilante Shit;Taylor Swift;1;2022-10-21;2022;Outubro;253650850;1948;0;80;Mi;Menor;80;16;28;17;0;12;39
+933;Question...?;Taylor Swift;1;2022-10-21;2022;Outubro;223064273;1608;0;109;Sol;Maior;75;11;50;20;0;30;17
+934;On BS;Drake, 21 Savage;2;2022-11-04;2022;Novembro;170413877;1338;0;158;Lá;Maior;84;33;36;2;0;39;59
+935;Mastermind;Taylor Swift;1;2022-10-21;2022;Outubro;218320587;1936;0;126;Mi;Maior;66;12;35;55;0;9;14
+936;Circo Loco;Drake, 21 Savage;2;2022-11-04;2022;Novembro;141720999;1794;0;104;Dó sustenido;Maior;73;25;61;1;0;32;7
+937;Labyrinth;Taylor Swift;1;2022-10-21;2022;Outubro;187339835;1597;0;110;Não informado;Maior;48;15;31;80;22;12;4
+938;Spin Bout U;Drake, 21 Savage;2;2022-11-04;2022;Novembro;198365537;1652;2;130;Sol;Maior;77;20;70;1;0;16;5
+939;Sweet Nothing;Taylor Swift;1;2022-10-21;2022;Outubro;186104310;1747;0;177;Não informado;Maior;34;39;16;97;0;12;5
+940;Would've, Could've, Should've;Taylor Swift;1;2022-10-21;2022;Outubro;177503916;1715;0;158;Sol;Maior;48;55;84;43;0;15;12
+941;Con La Brisa;Ludwig Goransson, Foudeqush;2;2022-11-04;2022;Novembro;71095708;486;0;114;Ré;Menor;62;25;44;51;33;14;3
+942;Privileged Rappers;Drake, 21 Savage;2;2022-11-04;2022;Novembro;112436403;1007;0;144;Fá;Maior;93;62;61;0;0;12;20
+943;The Astronaut;Jin;1;2022-10-28;2022;Outubro;203436468;481;9;125;Fá;Maior;54;22;76;0;0;14;3
+944;BackOutsideBoyz;Drake;1;2022-11-04;2022;Novembro;93367537;1045;0;142;Fá;Menor;85;40;43;4;0;39;32
+945;Broke Boys;Drake, 21 Savage;2;2022-11-04;2022;Novembro;106249219;1060;0;120;Ré;Maior;64;11;53;1;0;25;27
+946;The Great War;Taylor Swift;1;2022-10-21;2022;Outubro;181382590;1274;0;96;Fá;Maior;57;55;74;22;0;8;4
+947;My Mind & Me;Selena Gomez;1;2022-11-03;2022;Novembro;91473363;953;0;144;Lá;Maior;60;24;39;57;0;8;3
+948;Bigger Than The Whole Sky;Taylor Swift;1;2022-10-21;2022;Outubro;121871870;1180;0;166;Fá sustenido;Maior;42;7;24;83;1;12;6
+949;A Veces (feat. Feid);Feid, Paulo Londra;2;2022-11-03;2022;Novembro;73513683;573;0;92;Dó sustenido;Maior;80;81;67;4;0;8;6
+950;En La De Ella;Feid, Sech, Jhayco;3;2022-10-20;2022;Outubro;133895612;1320;0;97;Dó sustenido;Maior;82;67;77;8;0;12;5
+951;Alone;Burna Boy;1;2022-11-04;2022;Novembro;96007391;782;2;90;Mi;Menor;61;32;67;15;0;11;5
